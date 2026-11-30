@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T04:55:30.017842+00:00",
-    "lastUpdated": "November 29, 2026 - 04:55 AM UTC"
+    "generatedAt": "2026-11-30T05:33:08.816458+00:00",
+    "lastUpdated": "November 30, 2026 - 05:33 AM UTC"
   },
   "artists": {
     "total": [
@@ -43,8 +43,8 @@
       },
       {
         "name": "The Fratellis",
-        "minutes": 2250.39,
-        "plays": 650,
+        "minutes": 2253.92,
+        "plays": 651,
         "percentageOfMinutes": 6.3
       },
       {
@@ -1535,19 +1535,19 @@
         "name": "AiNA THE END",
         "minutes": 131.78,
         "plays": 40,
-        "percentageOfMinutes": 26.0
+        "percentageOfMinutes": 25.8
       },
       {
         "name": "The Fratellis",
-        "minutes": 124.38,
-        "plays": 36,
-        "percentageOfMinutes": 24.5
+        "minutes": 127.91,
+        "plays": 37,
+        "percentageOfMinutes": 25.0
       },
       {
         "name": "Creepy Nuts",
         "minutes": 108.28,
         "plays": 35,
-        "percentageOfMinutes": 21.3
+        "percentageOfMinutes": 21.2
       },
       {
         "name": "King Gnu",
@@ -1625,9 +1625,9 @@
       },
       {
         "name": "The Fratellis",
-        "minutes": 964.73,
-        "plays": 281,
-        "percentageOfMinutes": 36.2
+        "minutes": 968.26,
+        "plays": 282,
+        "percentageOfMinutes": 36.3
       },
       {
         "name": "TV Girl",
@@ -1749,7 +1749,7 @@
         "name": "Arctic Monkeys",
         "minutes": 6901.81,
         "plays": 2154,
-        "percentageOfMinutes": 22.4
+        "percentageOfMinutes": 22.5
       },
       {
         "name": "TV Girl",
@@ -1761,7 +1761,7 @@
         "name": "Masayoshi Takanaka",
         "minutes": 2725.25,
         "plays": 513,
-        "percentageOfMinutes": 8.8
+        "percentageOfMinutes": 8.9
       },
       {
         "name": "Clairo",
@@ -1771,15 +1771,15 @@
       },
       {
         "name": "The Fratellis",
-        "minutes": 2218.35,
-        "plays": 641,
+        "minutes": 2221.88,
+        "plays": 642,
         "percentageOfMinutes": 7.2
       },
       {
         "name": "beabadoobee",
-        "minutes": 1658.45,
-        "plays": 540,
-        "percentageOfMinutes": 5.4
+        "minutes": 1549.15,
+        "plays": 505,
+        "percentageOfMinutes": 5.0
       },
       {
         "name": "The Happy Fits",
@@ -2178,12 +2178,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "name": "Laufey",
-        "minutes": 22.61,
-        "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "name": "Fleetwood Mac",
         "minutes": 22.1,
         "plays": 5,
@@ -2301,6 +2295,12 @@
         "name": "Styx",
         "minutes": 17.15,
         "plays": 4,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "name": "Laufey",
+        "minutes": 16.96,
+        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -3402,6 +3402,13 @@
         "percentageOfMinutes": 0.6
       },
       {
+        "title": "Henrietta",
+        "artist": "The Fratellis",
+        "minutes": 208.0989,
+        "plays": 59,
+        "percentageOfMinutes": 0.6
+      },
+      {
         "title": "Ole Black 'n' Blue Eyes",
         "artist": "The Fratellis",
         "minutes": 207.28853333333333,
@@ -3413,13 +3420,6 @@
         "artist": "Arctic Monkeys",
         "minutes": 205.30005,
         "plays": 71,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Henrietta",
-        "artist": "The Fratellis",
-        "minutes": 204.5718,
-        "plays": 58,
         "percentageOfMinutes": 0.6
       },
       {
@@ -9365,14 +9365,14 @@
         "artist": "AiNA THE END",
         "minutes": 131.77866666666668,
         "plays": 40,
-        "percentageOfMinutes": 26.0
+        "percentageOfMinutes": 25.8
       },
       {
         "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
         "artist": "Creepy Nuts",
         "minutes": 108.28183333333334,
         "plays": 35,
-        "percentageOfMinutes": 21.3
+        "percentageOfMinutes": 21.2
       },
       {
         "title": "LOST IN PARADISE",
@@ -9386,7 +9386,7 @@
         "artist": "The Fratellis",
         "minutes": 21.5853,
         "plays": 6,
-        "percentageOfMinutes": 4.3
+        "percentageOfMinutes": 4.2
       },
       {
         "title": "KICK BACK",
@@ -9452,6 +9452,13 @@
         "percentageOfMinutes": 2.2
       },
       {
+        "title": "Henrietta",
+        "artist": "The Fratellis",
+        "minutes": 10.5813,
+        "plays": 3,
+        "percentageOfMinutes": 2.1
+      },
+      {
         "title": "Ole Black 'n' Blue Eyes",
         "artist": "The Fratellis",
         "minutes": 9.71665,
@@ -9476,13 +9483,6 @@
         "title": "Chelsea Dagger",
         "artist": "The Fratellis",
         "minutes": 7.172433333333333,
-        "plays": 2,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "title": "Henrietta",
-        "artist": "The Fratellis",
-        "minutes": 7.0542,
         "plays": 2,
         "percentageOfMinutes": 1.4
       },
@@ -9582,9 +9582,9 @@
       {
         "title": "Henrietta",
         "artist": "The Fratellis",
-        "minutes": 88.1775,
-        "plays": 25,
-        "percentageOfMinutes": 3.3
+        "minutes": 91.7046,
+        "plays": 26,
+        "percentageOfMinutes": 3.4
       },
       {
         "title": "Chelsea Dagger",
@@ -9619,7 +9619,7 @@
         "artist": "The Fratellis",
         "minutes": 75.92866666666667,
         "plays": 20,
-        "percentageOfMinutes": 2.9
+        "percentageOfMinutes": 2.8
       },
       {
         "title": "Flathead",
@@ -9633,7 +9633,7 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 70.6101,
         "plays": 22,
-        "percentageOfMinutes": 2.7
+        "percentageOfMinutes": 2.6
       },
       {
         "title": "Thief",
@@ -10279,7 +10279,7 @@
         "artist": "TV Girl",
         "minutes": 723.2025,
         "plays": 211,
-        "percentageOfMinutes": 2.3
+        "percentageOfMinutes": 2.4
       },
       {
         "title": "Amoeba",
@@ -10487,8 +10487,8 @@
       {
         "title": "Henrietta",
         "artist": "The Fratellis",
-        "minutes": 190.4634,
-        "plays": 54,
+        "minutes": 193.9905,
+        "plays": 55,
         "percentageOfMinutes": 0.6
       },
       {
@@ -10982,13 +10982,6 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "Beaches",
-        "artist": "beabadoobee",
-        "minutes": 92.0212,
-        "plays": 24,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "I'll Be Faithful",
         "artist": "TV Girl",
         "minutes": 90.46666666666667,
@@ -11021,6 +11014,13 @@
         "artist": "TV Girl",
         "minutes": 88.88366666666667,
         "plays": 22,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "Beaches",
+        "artist": "beabadoobee",
+        "minutes": 88.18698333333333,
+        "plays": 23,
         "percentageOfMinutes": 0.3
       },
       {
@@ -11304,13 +11304,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Everything I Want",
-        "artist": "beabadoobee",
-        "minutes": 63.74666666666667,
-        "plays": 20,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "Secret Door",
         "artist": "Arctic Monkeys",
         "minutes": 63.20203333333333,
@@ -11360,6 +11353,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "Everything I Want",
+        "artist": "beabadoobee",
+        "minutes": 60.559333333333335,
+        "plays": 19,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Everything You Do",
         "artist": "The Happy Fits",
         "minutes": 60.282,
@@ -11385,13 +11385,6 @@
         "artist": "King Gnu",
         "minutes": 58.46425,
         "plays": 15,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "Take A Bite",
-        "artist": "beabadoobee",
-        "minutes": 58.25086666666667,
-        "plays": 22,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11437,6 +11430,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "Take A Bite",
+        "artist": "beabadoobee",
+        "minutes": 55.6031,
+        "plays": 21,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Till You Tell Me to Leave",
         "artist": "TV Girl",
         "minutes": 55.099466666666665,
@@ -11455,13 +11455,6 @@
         "artist": "The Fratellis",
         "minutes": 53.56666666666667,
         "plays": 10,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "A Cruel Affair",
-        "artist": "beabadoobee",
-        "minutes": 53.214,
-        "plays": 21,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11535,6 +11528,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "A Cruel Affair",
+        "artist": "beabadoobee",
+        "minutes": 48.146,
+        "plays": 19,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Television / So Far So Good",
         "artist": "Rex Orange County",
         "minutes": 48.14333333333333,
@@ -11553,20 +11553,6 @@
         "artist": "Royal Blood",
         "minutes": 47.578066666666665,
         "plays": 14,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "Ever Seen",
-        "artist": "beabadoobee",
-        "minutes": 47.544,
-        "plays": 14,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "A Night To Remember",
-        "artist": "beabadoobee",
-        "minutes": 46.6776,
-        "plays": 12,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11633,6 +11619,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "A Night To Remember",
+        "artist": "beabadoobee",
+        "minutes": 42.7878,
+        "plays": 11,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Little Monster",
         "artist": "Royal Blood",
         "minutes": 42.4618,
@@ -11668,17 +11661,17 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Ever Seen",
+        "artist": "beabadoobee",
+        "minutes": 40.752,
+        "plays": 12,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Electroman Adventures",
         "artist": "Waterflame",
         "minutes": 40.688266666666664,
         "plays": 16,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Soren",
-        "artist": "beabadoobee",
-        "minutes": 40.324,
-        "plays": 10,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11752,6 +11745,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Soren",
+        "artist": "beabadoobee",
+        "minutes": 36.2916,
+        "plays": 9,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "PALM STREET",
         "artist": "Masayoshi Takanaka",
         "minutes": 36.0,
@@ -11770,13 +11770,6 @@
         "artist": "The Happy Fits",
         "minutes": 35.42066666666667,
         "plays": 13,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Dance with Me",
-        "artist": "beabadoobee",
-        "minutes": 35.1423,
-        "plays": 9,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11833,6 +11826,13 @@
         "artist": "beabadoobee",
         "minutes": 31.30216666666667,
         "plays": 10,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Dance with Me",
+        "artist": "beabadoobee",
+        "minutes": 31.2376,
+        "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11951,13 +11951,6 @@
         "title": "Estranged",
         "artist": "beabadoobee",
         "minutes": 29.7135,
-        "plays": 10,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "the perfect pair",
-        "artist": "beabadoobee",
-        "minutes": 29.588833333333334,
         "plays": 10,
         "percentageOfMinutes": 0.1
       },
@@ -12081,13 +12074,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "I Wish I Was Stephen Malkmus",
-        "artist": "beabadoobee",
-        "minutes": 27.050333333333334,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Hard To Be God",
         "artist": "Dead Poet Society",
         "minutes": 26.8488,
@@ -12109,10 +12095,10 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "You\u2019re here that\u2019s the thing",
+        "title": "the perfect pair",
         "artist": "beabadoobee",
-        "minutes": 26.48,
-        "plays": 8,
+        "minutes": 26.62995,
+        "plays": 9,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12158,13 +12144,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "California",
-        "artist": "beabadoobee",
-        "minutes": 25.84395,
-        "plays": 9,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Bubblegum Bitch",
         "artist": "MARINA",
         "minutes": 25.777666666666665,
@@ -12183,13 +12162,6 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 25.5555,
         "plays": 5,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "The Way I Spoke",
-        "artist": "beabadoobee",
-        "minutes": 25.5021,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12305,6 +12277,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "I Wish I Was Stephen Malkmus",
+        "artist": "beabadoobee",
+        "minutes": 23.186,
+        "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "How Did We Get So Dark?",
         "artist": "Royal Blood",
         "minutes": 23.092183333333335,
@@ -12312,16 +12291,16 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "I Only Lie When I Love You",
-        "artist": "Royal Blood",
-        "minutes": 22.629333333333335,
+        "title": "California",
+        "artist": "beabadoobee",
+        "minutes": 22.9724,
         "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "From The Start",
-        "artist": "Laufey",
-        "minutes": 22.609733333333335,
+        "title": "I Only Lie When I Love You",
+        "artist": "Royal Blood",
+        "minutes": 22.629333333333335,
         "plays": 8,
         "percentageOfMinutes": 0.1
       },
@@ -12337,13 +12316,6 @@
         "artist": "Waterflame",
         "minutes": 22.367583333333332,
         "plays": 13,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "If You Want To",
-        "artist": "beabadoobee",
-        "minutes": 22.3638,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12424,6 +12396,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "The Way I Spoke",
+        "artist": "beabadoobee",
+        "minutes": 21.25175,
+        "plays": 5,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Powerlines",
         "artist": "beabadoobee",
         "minutes": 20.812283333333333,
@@ -12473,9 +12452,9 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Tired",
+        "title": "You\u2019re here that\u2019s the thing",
         "artist": "beabadoobee",
-        "minutes": 19.9514,
+        "minutes": 19.86,
         "plays": 6,
         "percentageOfMinutes": 0.1
       },
@@ -12518,13 +12497,6 @@
         "title": "Blouse",
         "artist": "Clairo",
         "minutes": 19.5376,
-        "plays": 6,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Worth It",
-        "artist": "beabadoobee",
-        "minutes": 19.4173,
         "plays": 6,
         "percentageOfMinutes": 0.1
       },
@@ -12592,17 +12564,17 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "If You Want To",
+        "artist": "beabadoobee",
+        "minutes": 18.6365,
+        "plays": 5,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Heaven Is a Bedroom",
         "artist": "TV Girl",
         "minutes": 18.589266666666667,
         "plays": 4,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Last Day On Earth",
-        "artist": "beabadoobee",
-        "minutes": 18.52975,
-        "plays": 5,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12627,13 +12599,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "The Man Who Left Too Soon",
-        "artist": "beabadoobee",
-        "minutes": 18.206666666666667,
-        "plays": 10,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Loose Change",
         "artist": "Royal Blood",
         "minutes": 18.198366666666665,
@@ -12652,13 +12617,6 @@
         "artist": "Red Hot Chili Peppers",
         "minutes": 17.933333333333334,
         "plays": 4,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Apple Cider",
-        "artist": "beabadoobee",
-        "minutes": 17.8918,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12711,16 +12669,23 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Coffee",
-        "artist": "beabadoobee",
-        "minutes": 16.909866666666666,
-        "plays": 8,
+        "title": "From The Start",
+        "artist": "Laufey",
+        "minutes": 16.9573,
+        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
         "title": "Rhinestone Eyes",
         "artist": "Gorillaz",
         "minutes": 16.681083333333333,
+        "plays": 5,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Tired",
+        "artist": "beabadoobee",
+        "minutes": 16.626166666666666,
         "plays": 5,
         "percentageOfMinutes": 0.1
       },
@@ -12732,17 +12697,10 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Care",
+        "title": "Worth It",
         "artist": "beabadoobee",
-        "minutes": 16.2495,
+        "minutes": 16.181083333333333,
         "plays": 5,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Real Man",
-        "artist": "beabadoobee",
-        "minutes": 16.06,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12760,20 +12718,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Coming Home",
-        "artist": "beabadoobee",
-        "minutes": 15.848,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Everest",
-        "artist": "beabadoobee",
-        "minutes": 15.8195,
-        "plays": 6,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Estrelar",
         "artist": "Marcos Valle",
         "minutes": 15.67465,
@@ -12785,13 +12729,6 @@
         "artist": "Flight Facilities",
         "minutes": 15.6524,
         "plays": 4,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "the way things go",
-        "artist": "beabadoobee",
-        "minutes": 15.65,
-        "plays": 5,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12872,10 +12809,24 @@
         "percentageOfMinutes": 0.0
       },
       {
+        "title": "Coffee",
+        "artist": "beabadoobee",
+        "minutes": 14.796133333333334,
+        "plays": 7,
+        "percentageOfMinutes": 0.0
+      },
+      {
         "title": "Triggers",
         "artist": "Royal Blood",
         "minutes": 14.652666666666667,
         "plays": 5,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "The Man Who Left Too Soon",
+        "artist": "beabadoobee",
+        "minutes": 14.565333333333333,
+        "plays": 8,
         "percentageOfMinutes": 0.0
       },
       {
@@ -12921,6 +12872,13 @@
         "percentageOfMinutes": 0.0
       },
       {
+        "title": "Coming Home",
+        "artist": "beabadoobee",
+        "minutes": 13.584,
+        "plays": 6,
+        "percentageOfMinutes": 0.0
+      },
+      {
         "title": "The Chain - 2004 Remaster",
         "artist": "Fleetwood Mac",
         "minutes": 13.51065,
@@ -12939,6 +12897,13 @@
         "artist": "The Happy Fits",
         "minutes": 13.417133333333334,
         "plays": 4,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "Real Man",
+        "artist": "beabadoobee",
+        "minutes": 13.383333333333333,
+        "plays": 5,
         "percentageOfMinutes": 0.0
       },
       {
@@ -12984,6 +12949,13 @@
         "percentageOfMinutes": 0.0
       },
       {
+        "title": "Everest",
+        "artist": "beabadoobee",
+        "minutes": 13.182916666666667,
+        "plays": 5,
+        "percentageOfMinutes": 0.0
+      },
+      {
         "title": "Burning Pile",
         "artist": "Mother Mother",
         "minutes": 13.10865,
@@ -13012,10 +12984,10 @@
         "percentageOfMinutes": 0.0
       },
       {
-        "title": "How Was Your Day?",
+        "title": "Care",
         "artist": "beabadoobee",
-        "minutes": 13.0012,
-        "plays": 3,
+        "minutes": 12.9996,
+        "plays": 4,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13068,6 +13040,13 @@
         "percentageOfMinutes": 0.0
       },
       {
+        "title": "the way things go",
+        "artist": "beabadoobee",
+        "minutes": 12.52,
+        "plays": 4,
+        "percentageOfMinutes": 0.0
+      },
+      {
         "title": "Live in the Moment",
         "artist": "Portugal. The Man",
         "minutes": 12.3393,
@@ -13079,13 +13058,6 @@
         "artist": "ThxSoMch",
         "minutes": 12.322833333333334,
         "plays": 5,
-        "percentageOfMinutes": 0.0
-      },
-      {
-        "title": "One Time",
-        "artist": "beabadoobee",
-        "minutes": 12.306666666666667,
-        "plays": 4,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13114,6 +13086,13 @@
         "artist": "The Happy Fits",
         "minutes": 11.9806,
         "plays": 3,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "Apple Cider",
+        "artist": "beabadoobee",
+        "minutes": 11.927866666666667,
+        "plays": 4,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13155,13 +13134,6 @@
         "title": "Two of Many",
         "artist": "The Happy Fits",
         "minutes": 11.726666666666667,
-        "plays": 5,
-        "percentageOfMinutes": 0.0
-      },
-      {
-        "title": "Home Alone",
-        "artist": "beabadoobee",
-        "minutes": 11.694583333333334,
         "plays": 5,
         "percentageOfMinutes": 0.0
       },
@@ -13208,17 +13180,17 @@
         "percentageOfMinutes": 0.0
       },
       {
-        "title": "Glue Song",
-        "artist": "beabadoobee",
-        "minutes": 11.2555,
-        "plays": 5,
-        "percentageOfMinutes": 0.0
-      },
-      {
         "title": "Bunny Girl",
         "artist": "1nonly",
         "minutes": 11.1298,
         "plays": 4,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "Last Day On Earth",
+        "artist": "beabadoobee",
+        "minutes": 11.11785,
+        "plays": 3,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13446,6 +13418,13 @@
         "percentageOfMinutes": 0.0
       },
       {
+        "title": "Home Alone",
+        "artist": "beabadoobee",
+        "minutes": 9.355666666666666,
+        "plays": 4,
+        "percentageOfMinutes": 0.0
+      },
+      {
         "title": "Mountains At Midnight",
         "artist": "Royal Blood",
         "minutes": 9.3098,
@@ -13464,6 +13443,13 @@
         "artist": "Tion Wayne",
         "minutes": 9.2695,
         "plays": 2,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "One Time",
+        "artist": "beabadoobee",
+        "minutes": 9.23,
+        "plays": 3,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13492,6 +13478,13 @@
         "artist": "Tyler, The Creator",
         "minutes": 9.0193,
         "plays": 3,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "Glue Song",
+        "artist": "beabadoobee",
+        "minutes": 9.0044,
+        "plays": 4,
         "percentageOfMinutes": 0.0
       },
       {
@@ -13534,6 +13527,13 @@
         "artist": "Clairo",
         "minutes": 8.73825,
         "plays": 3,
+        "percentageOfMinutes": 0.0
+      },
+      {
+        "title": "How Was Your Day?",
+        "artist": "beabadoobee",
+        "minutes": 8.667466666666666,
+        "plays": 2,
         "percentageOfMinutes": 0.0
       },
       {
