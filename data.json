@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T05:33:08.816458+00:00",
-    "lastUpdated": "November 30, 2026 - 05:33 AM UTC"
+    "generatedAt": "2026-12-01T13:29:18.847296+00:00",
+    "lastUpdated": "December 01, 2026 - 01:29 PM UTC"
   },
   "artists": {
     "total": [
@@ -9,13 +9,13 @@
         "name": "Arctic Monkeys",
         "minutes": 6928.26,
         "plays": 2161,
-        "percentageOfMinutes": 19.4
+        "percentageOfMinutes": 19.3
       },
       {
         "name": "TV Girl",
-        "minutes": 5659.23,
-        "plays": 1648,
-        "percentageOfMinutes": 15.9
+        "minutes": 5662.97,
+        "plays": 1649,
+        "percentageOfMinutes": 15.8
       },
       {
         "name": "beabadoobee",
@@ -25,15 +25,15 @@
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 2737.01,
-        "plays": 515,
-        "percentageOfMinutes": 7.7
+        "minutes": 2876.04,
+        "plays": 541,
+        "percentageOfMinutes": 8.0
       },
       {
         "name": "The Happy Fits",
         "minutes": 2637.99,
         "plays": 806,
-        "percentageOfMinutes": 7.4
+        "percentageOfMinutes": 7.3
       },
       {
         "name": "Clairo",
@@ -43,9 +43,9 @@
       },
       {
         "name": "The Fratellis",
-        "minutes": 2253.92,
-        "plays": 651,
-        "percentageOfMinutes": 6.3
+        "minutes": 2281.38,
+        "plays": 659,
+        "percentageOfMinutes": 6.4
       },
       {
         "name": "Royal Blood",
@@ -57,13 +57,13 @@
         "name": "Cage The Elephant",
         "minutes": 662.41,
         "plays": 187,
-        "percentageOfMinutes": 1.9
+        "percentageOfMinutes": 1.8
       },
       {
         "name": "Jordana",
         "minutes": 410.88,
         "plays": 141,
-        "percentageOfMinutes": 1.2
+        "percentageOfMinutes": 1.1
       },
       {
         "name": "Tame Impala",
@@ -108,15 +108,15 @@
         "percentageOfMinutes": 0.6
       },
       {
-        "name": "Bo Burnham",
-        "minutes": 220.24,
-        "plays": 48,
+        "name": "The Rills",
+        "minutes": 222.75,
+        "plays": 76,
         "percentageOfMinutes": 0.6
       },
       {
-        "name": "The Rills",
-        "minutes": 219.82,
-        "plays": 75,
+        "name": "Bo Burnham",
+        "minutes": 220.24,
+        "plays": 48,
         "percentageOfMinutes": 0.6
       },
       {
@@ -133,8 +133,14 @@
       },
       {
         "name": "Hot Freaks",
-        "minutes": 140.65,
-        "plays": 33,
+        "minutes": 144.92,
+        "plays": 34,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "name": "AiNA THE END",
+        "minutes": 138.37,
+        "plays": 42,
         "percentageOfMinutes": 0.4
       },
       {
@@ -144,27 +150,21 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "name": "AiNA THE END",
-        "minutes": 131.78,
-        "plays": 40,
+        "name": "Creepy Nuts",
+        "minutes": 129.94,
+        "plays": 42,
         "percentageOfMinutes": 0.4
       },
       {
         "name": "Mars Argo",
-        "minutes": 125.02,
-        "plays": 36,
+        "minutes": 128.5,
+        "plays": 37,
         "percentageOfMinutes": 0.4
       },
       {
         "name": "bbno$",
         "minutes": 124.18,
         "plays": 53,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "name": "Creepy Nuts",
-        "minutes": 123.75,
-        "plays": 40,
         "percentageOfMinutes": 0.3
       },
       {
@@ -294,6 +294,12 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "name": "Ninja Sex Party",
+        "minutes": 44.0,
+        "plays": 16,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "name": "Queen",
         "minutes": 42.06,
         "plays": 12,
@@ -303,12 +309,6 @@
         "name": "Chris Christodoulou",
         "minutes": 41.69,
         "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "name": "Ninja Sex Party",
-        "minutes": 41.25,
-        "plays": 15,
         "percentageOfMinutes": 0.1
       },
       {
@@ -1532,236 +1532,127 @@
     ],
     "lastWeek": [
       {
-        "name": "AiNA THE END",
-        "minutes": 131.78,
-        "plays": 40,
-        "percentageOfMinutes": 25.8
+        "name": "The Fratellis",
+        "minutes": 155.37,
+        "plays": 45,
+        "percentageOfMinutes": 22.0
       },
       {
-        "name": "The Fratellis",
-        "minutes": 127.91,
-        "plays": 37,
-        "percentageOfMinutes": 25.0
+        "name": "Masayoshi Takanaka",
+        "minutes": 139.02,
+        "plays": 26,
+        "percentageOfMinutes": 19.7
+      },
+      {
+        "name": "AiNA THE END",
+        "minutes": 138.37,
+        "plays": 42,
+        "percentageOfMinutes": 19.6
       },
       {
         "name": "Creepy Nuts",
-        "minutes": 108.28,
-        "plays": 35,
-        "percentageOfMinutes": 21.2
+        "minutes": 114.47,
+        "plays": 37,
+        "percentageOfMinutes": 16.2
       },
       {
         "name": "King Gnu",
         "minutes": 33.58,
         "plays": 9,
-        "percentageOfMinutes": 6.6
+        "percentageOfMinutes": 4.7
       },
       {
         "name": "Kenshi Yonezu",
         "minutes": 31.98,
         "plays": 11,
-        "percentageOfMinutes": 6.3
+        "percentageOfMinutes": 4.5
       },
       {
         "name": "ALI",
         "minutes": 27.33,
         "plays": 5,
-        "percentageOfMinutes": 5.4
+        "percentageOfMinutes": 3.9
       },
       {
         "name": "MOB CHOIR",
         "minutes": 15.83,
         "plays": 4,
-        "percentageOfMinutes": 3.1
+        "percentageOfMinutes": 2.2
       },
       {
         "name": "Masatoshi Ono",
         "minutes": 8.58,
         "plays": 2,
-        "percentageOfMinutes": 1.7
+        "percentageOfMinutes": 1.2
+      },
+      {
+        "name": "Hot Freaks",
+        "minutes": 8.52,
+        "plays": 2,
+        "percentageOfMinutes": 1.2
+      },
+      {
+        "name": "Mars Argo",
+        "minutes": 6.95,
+        "plays": 2,
+        "percentageOfMinutes": 1.0
       },
       {
         "name": "The Long Faces",
         "minutes": 6.23,
         "plays": 2,
-        "percentageOfMinutes": 1.2
+        "percentageOfMinutes": 0.9
+      },
+      {
+        "name": "The Rills",
+        "minutes": 5.86,
+        "plays": 2,
+        "percentageOfMinutes": 0.8
       },
       {
         "name": "The Strokes",
         "minutes": 5.15,
         "plays": 1,
-        "percentageOfMinutes": 1.0
+        "percentageOfMinutes": 0.7
       },
       {
-        "name": "Hot Freaks",
-        "minutes": 4.26,
+        "name": "TV Girl",
+        "minutes": 3.73,
         "plays": 1,
-        "percentageOfMinutes": 0.8
+        "percentageOfMinutes": 0.5
       },
       {
         "name": "Her's",
         "minutes": 3.52,
         "plays": 1,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "name": "Mars Argo",
-        "minutes": 3.47,
-        "plays": 1,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "name": "The Rills",
-        "minutes": 2.93,
-        "plays": 1,
-        "percentageOfMinutes": 0.6
-      }
-    ],
-    "month": [
-      {
-        "name": "Masayoshi Takanaka",
-        "minutes": 987.98,
-        "plays": 198,
-        "percentageOfMinutes": 37.1
-      },
-      {
-        "name": "The Fratellis",
-        "minutes": 968.26,
-        "plays": 282,
-        "percentageOfMinutes": 36.3
-      },
-      {
-        "name": "TV Girl",
-        "minutes": 135.91,
-        "plays": 40,
-        "percentageOfMinutes": 5.1
-      },
-      {
-        "name": "AiNA THE END",
-        "minutes": 131.78,
-        "plays": 40,
-        "percentageOfMinutes": 4.9
-      },
-      {
-        "name": "Creepy Nuts",
-        "minutes": 123.75,
-        "plays": 40,
-        "percentageOfMinutes": 4.6
-      },
-      {
-        "name": "Kenshi Yonezu",
-        "minutes": 61.87,
-        "plays": 22,
-        "percentageOfMinutes": 2.3
-      },
-      {
-        "name": "Wilco",
-        "minutes": 44.36,
-        "plays": 10,
-        "percentageOfMinutes": 1.7
-      },
-      {
-        "name": "The Rills",
-        "minutes": 38.06,
-        "plays": 13,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "name": "King Gnu",
-        "minutes": 37.18,
-        "plays": 10,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "name": "ALI",
-        "minutes": 32.8,
-        "plays": 6,
-        "percentageOfMinutes": 1.2
-      },
-      {
-        "name": "The Long Faces",
-        "minutes": 24.93,
-        "plays": 8,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "name": "MOB CHOIR",
-        "minutes": 19.78,
-        "plays": 5,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "name": "Arctic Monkeys",
-        "minutes": 13.55,
-        "plays": 4,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "name": "Masatoshi Ono",
-        "minutes": 12.88,
-        "plays": 3,
         "percentageOfMinutes": 0.5
       },
       {
         "name": "Ninja Sex Party",
-        "minutes": 11.0,
-        "plays": 4,
+        "minutes": 2.75,
+        "plays": 1,
         "percentageOfMinutes": 0.4
-      },
-      {
-        "name": "The Strokes",
-        "minutes": 5.15,
-        "plays": 1,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "name": "Hot Freaks",
-        "minutes": 4.26,
-        "plays": 1,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "name": "FLOW",
-        "minutes": 3.64,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "name": "Her's",
-        "minutes": 3.52,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "name": "Mars Argo",
-        "minutes": 3.47,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "name": "Jordana",
-        "minutes": 2.36,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
       }
     ],
+    "month": [],
     "year": [
       {
         "name": "Arctic Monkeys",
         "minutes": 6901.81,
         "plays": 2154,
-        "percentageOfMinutes": 22.5
+        "percentageOfMinutes": 22.3
       },
       {
         "name": "TV Girl",
-        "minutes": 5659.23,
-        "plays": 1648,
-        "percentageOfMinutes": 18.4
+        "minutes": 5662.97,
+        "plays": 1649,
+        "percentageOfMinutes": 18.3
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 2725.25,
-        "plays": 513,
-        "percentageOfMinutes": 8.9
+        "minutes": 2864.27,
+        "plays": 539,
+        "percentageOfMinutes": 9.3
       },
       {
         "name": "Clairo",
@@ -1771,9 +1662,9 @@
       },
       {
         "name": "The Fratellis",
-        "minutes": 2221.88,
-        "plays": 642,
-        "percentageOfMinutes": 7.2
+        "minutes": 2249.34,
+        "plays": 650,
+        "percentageOfMinutes": 7.3
       },
       {
         "name": "beabadoobee",
@@ -1830,15 +1721,15 @@
         "percentageOfMinutes": 0.7
       },
       {
-        "name": "Bo Burnham",
-        "minutes": 220.24,
-        "plays": 48,
+        "name": "The Rills",
+        "minutes": 222.75,
+        "plays": 76,
         "percentageOfMinutes": 0.7
       },
       {
-        "name": "The Rills",
-        "minutes": 219.82,
-        "plays": 75,
+        "name": "Bo Burnham",
+        "minutes": 220.24,
+        "plays": 48,
         "percentageOfMinutes": 0.7
       },
       {
@@ -1861,20 +1752,20 @@
       },
       {
         "name": "Hot Freaks",
-        "minutes": 140.65,
-        "plays": 33,
+        "minutes": 144.92,
+        "plays": 34,
         "percentageOfMinutes": 0.5
+      },
+      {
+        "name": "AiNA THE END",
+        "minutes": 138.37,
+        "plays": 42,
+        "percentageOfMinutes": 0.4
       },
       {
         "name": "Masatoshi Ono",
         "minutes": 137.34,
         "plays": 32,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "name": "AiNA THE END",
-        "minutes": 131.78,
-        "plays": 40,
         "percentageOfMinutes": 0.4
       },
       {
@@ -1884,27 +1775,27 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "name": "Creepy Nuts",
+        "minutes": 129.94,
+        "plays": 42,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "name": "Mars Argo",
+        "minutes": 128.5,
+        "plays": 37,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "name": "Cage The Elephant",
         "minutes": 127.39,
         "plays": 38,
         "percentageOfMinutes": 0.4
       },
       {
-        "name": "Mars Argo",
-        "minutes": 125.02,
-        "plays": 36,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "name": "bbno$",
         "minutes": 124.18,
         "plays": 53,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "name": "Creepy Nuts",
-        "minutes": 123.75,
-        "plays": 40,
         "percentageOfMinutes": 0.4
       },
       {
@@ -2019,18 +1910,18 @@
         "name": "Softwilly",
         "minutes": 46.27,
         "plays": 19,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "name": "Ninja Sex Party",
+        "minutes": 44.0,
+        "plays": 16,
+        "percentageOfMinutes": 0.1
       },
       {
         "name": "Chris Christodoulou",
         "minutes": 41.69,
         "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "name": "Ninja Sex Party",
-        "minutes": 41.25,
-        "plays": 15,
         "percentageOfMinutes": 0.1
       },
       {
@@ -3252,7 +3143,7 @@
         "artist": "Arctic Monkeys",
         "minutes": 376.6967333333333,
         "plays": 109,
-        "percentageOfMinutes": 1.1
+        "percentageOfMinutes": 1.0
       },
       {
         "title": "505",
@@ -3278,8 +3169,8 @@
       {
         "title": "She's Not Gone Yet but She's Leaving",
         "artist": "The Fratellis",
-        "minutes": 283.91333333333336,
-        "plays": 74,
+        "minutes": 287.75,
+        "plays": 75,
         "percentageOfMinutes": 0.8
       },
       {
@@ -3301,6 +3192,13 @@
         "artist": "Arctic Monkeys",
         "minutes": 250.62275,
         "plays": 105,
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "READY TO FLY",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 250.2078,
+        "plays": 36,
         "percentageOfMinutes": 0.7
       },
       {
@@ -3339,17 +3237,10 @@
         "percentageOfMinutes": 0.7
       },
       {
-        "title": "READY TO FLY",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 236.30736666666667,
-        "plays": 34,
-        "percentageOfMinutes": 0.7
-      },
-      {
         "title": "Whistle For The Choir",
         "artist": "The Fratellis",
-        "minutes": 233.84075,
-        "plays": 65,
+        "minutes": 241.03585,
+        "plays": 67,
         "percentageOfMinutes": 0.7
       },
       {
@@ -3367,17 +3258,17 @@
         "percentageOfMinutes": 0.6
       },
       {
+        "title": "Bones",
+        "artist": "The Rills",
+        "minutes": 219.6,
+        "plays": 75,
+        "percentageOfMinutes": 0.6
+      },
+      {
         "title": "Teddy Picker",
         "artist": "Arctic Monkeys",
         "minutes": 216.864,
         "plays": 81,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Bones",
-        "artist": "The Rills",
-        "minutes": 216.672,
-        "plays": 74,
         "percentageOfMinutes": 0.6
       },
       {
@@ -3395,24 +3286,24 @@
         "percentageOfMinutes": 0.6
       },
       {
-        "title": "Natalie Wood",
-        "artist": "TV Girl",
-        "minutes": 208.1066,
-        "plays": 52,
-        "percentageOfMinutes": 0.6
-      },
-      {
         "title": "Henrietta",
         "artist": "The Fratellis",
-        "minutes": 208.0989,
-        "plays": 59,
+        "minutes": 211.626,
+        "plays": 60,
         "percentageOfMinutes": 0.6
       },
       {
         "title": "Ole Black 'n' Blue Eyes",
         "artist": "The Fratellis",
-        "minutes": 207.28853333333333,
-        "plays": 64,
+        "minutes": 210.52741666666665,
+        "plays": 65,
+        "percentageOfMinutes": 0.6
+      },
+      {
+        "title": "Natalie Wood",
+        "artist": "TV Girl",
+        "minutes": 208.1066,
+        "plays": 52,
         "percentageOfMinutes": 0.6
       },
       {
@@ -3425,16 +3316,16 @@
       {
         "title": "Flathead",
         "artist": "The Fratellis",
-        "minutes": 197.44,
-        "plays": 60,
+        "minutes": 200.73066666666668,
+        "plays": 61,
         "percentageOfMinutes": 0.6
       },
       {
         "title": "Anjela",
         "artist": "TV Girl",
-        "minutes": 194.21393333333333,
-        "plays": 52,
-        "percentageOfMinutes": 0.5
+        "minutes": 197.94881666666666,
+        "plays": 53,
+        "percentageOfMinutes": 0.6
       },
       {
         "title": "Beaches",
@@ -3574,7 +3465,7 @@
         "artist": "Arctic Monkeys",
         "minutes": 161.3808,
         "plays": 48,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "Slow Dance",
@@ -3612,6 +3503,20 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "For The Girl",
+        "artist": "The Fratellis",
+        "minutes": 147.63415,
+        "plays": 53,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Chelsea Dagger",
+        "artist": "The Fratellis",
+        "minutes": 147.03488333333334,
+        "plays": 41,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Pretty Visitors",
         "artist": "Arctic Monkeys",
         "minutes": 147.004,
@@ -3626,17 +3531,10 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "For The Girl",
-        "artist": "The Fratellis",
-        "minutes": 144.8486,
-        "plays": 52,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Chelsea Dagger",
-        "artist": "The Fratellis",
-        "minutes": 143.44866666666667,
-        "plays": 40,
+        "title": "Puppy Princess",
+        "artist": "Hot Freaks",
+        "minutes": 144.91536666666667,
+        "plays": 34,
         "percentageOfMinutes": 0.4
       },
       {
@@ -3647,17 +3545,17 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Puppy Princess",
-        "artist": "Hot Freaks",
-        "minutes": 140.65315,
-        "plays": 33,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "A Night To Remember",
         "artist": "beabadoobee",
         "minutes": 140.0328,
         "plays": 36,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
+        "artist": "AiNA THE END",
+        "minutes": 138.3676,
+        "plays": 42,
         "percentageOfMinutes": 0.4
       },
       {
@@ -3703,13 +3601,6 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
-        "artist": "AiNA THE END",
-        "minutes": 131.77866666666668,
-        "plays": 40,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "Not Allowed",
         "artist": "TV Girl",
         "minutes": 131.49346666666668,
@@ -3721,6 +3612,20 @@
         "artist": "Tame Impala",
         "minutes": 130.12358333333333,
         "plays": 35,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
+        "artist": "Creepy Nuts",
+        "minutes": 129.9382,
+        "plays": 42,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Using You",
+        "artist": "Mars Argo",
+        "minutes": 128.49606666666668,
+        "plays": 37,
         "percentageOfMinutes": 0.4
       },
       {
@@ -3738,13 +3643,6 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Using You",
-        "artist": "Mars Argo",
-        "minutes": 125.0232,
-        "plays": 36,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "Old Yellow Bricks",
         "artist": "Arctic Monkeys",
         "minutes": 124.75533333333334,
@@ -3759,17 +3657,17 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
-        "artist": "Creepy Nuts",
-        "minutes": 123.75066666666666,
-        "plays": 40,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
         "artist": "Masayoshi Takanaka",
         "minutes": 122.671,
         "plays": 20,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 122.5,
+        "plays": 21,
         "percentageOfMinutes": 0.3
       },
       {
@@ -3875,13 +3773,6 @@
         "artist": "TV Girl",
         "minutes": 110.925,
         "plays": 27,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 110.83333333333333,
-        "plays": 19,
         "percentageOfMinutes": 0.3
       },
       {
@@ -4067,6 +3958,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 93.87013333333333,
+        "plays": 16,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Worth It",
         "artist": "beabadoobee",
         "minutes": 93.85028333333334,
@@ -4134,14 +4032,14 @@
         "artist": "Arctic Monkeys",
         "minutes": 89.38423333333333,
         "plays": 38,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 0.2
       },
       {
         "title": "The Way I Spoke",
         "artist": "beabadoobee",
         "minutes": 89.25735,
         "plays": 21,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 0.2
       },
       {
         "title": "Fake Tales Of San Francisco",
@@ -4190,6 +4088,13 @@
         "artist": "The Fratellis",
         "minutes": 86.55541666666667,
         "plays": 25,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 85.4265,
+        "plays": 15,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4242,13 +4147,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 82.13636666666666,
-        "plays": 14,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "A Cruel Affair",
         "artist": "beabadoobee",
         "minutes": 81.088,
@@ -4274,6 +4172,13 @@
         "artist": "beabadoobee",
         "minutes": 80.3,
         "plays": 30,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 80.23875,
+        "plays": 25,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4354,6 +4259,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "RAINBOW",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 74.72,
+        "plays": 12,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Mary",
         "artist": "The Happy Fits",
         "minutes": 74.64765,
@@ -4365,6 +4277,13 @@
         "artist": "The Happy Fits",
         "minutes": 74.22866666666667,
         "plays": 20,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 73.96666666666667,
+        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4386,6 +4305,13 @@
         "artist": "TV Girl",
         "minutes": 73.125,
         "plays": 25,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 72.33333333333333,
+        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4431,13 +4357,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 70.6101,
-        "plays": 22,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "The Night in Question",
         "artist": "TV Girl",
         "minutes": 70.1,
@@ -4470,13 +4389,6 @@
         "artist": "beabadoobee",
         "minutes": 68.55116666666666,
         "plays": 26,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 68.3412,
-        "plays": 12,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4515,6 +4427,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "SAMBA PATI",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 63.17666666666667,
+        "plays": 11,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Rich Girl",
         "artist": "Gwen Stefani",
         "minutes": 62.99013333333333,
@@ -4533,13 +4452,6 @@
         "artist": "The Happy Fits",
         "minutes": 62.2206,
         "plays": 26,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "SUNDROPS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 62.0,
-        "plays": 12,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4620,9 +4532,9 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "SPEED OF LOVE",
+        "title": "JUST THE WAY YOU ARE",
         "artist": "Masayoshi Takanaka",
-        "minutes": 58.11666666666667,
+        "minutes": 56.60105,
         "plays": 11,
         "percentageOfMinutes": 0.2
       },
@@ -4645,13 +4557,6 @@
         "artist": "Waterflame",
         "minutes": 56.0715,
         "plays": 30,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "RAINBOW",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 56.04,
-        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4729,14 +4634,14 @@
         "artist": "beabadoobee",
         "minutes": 53.79508333333333,
         "plays": 23,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.1
       },
       {
         "title": "Rock n Roll Will Break Your Heart",
         "artist": "The Fratellis",
         "minutes": 53.56666666666667,
         "plays": 10,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.1
       },
       {
         "title": "Coffee",
@@ -4750,13 +4655,6 @@
         "artist": "The Cardigans",
         "minutes": 51.7208,
         "plays": 16,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "SAMBA PATI",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 51.69,
-        "plays": 9,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4851,13 +4749,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "JUST THE WAY YOU ARE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 46.30995,
-        "plays": 9,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Little One",
         "artist": "The Happy Fits",
         "minutes": 45.453633333333336,
@@ -4876,6 +4767,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 44.10195,
         "plays": 9,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Mansion Party",
+        "artist": "Ninja Sex Party",
+        "minutes": 44.00373333333334,
+        "plays": 16,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4932,13 +4830,6 @@
         "artist": "Bo Burnham",
         "minutes": 41.39985,
         "plays": 9,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Mansion Party",
-        "artist": "Ninja Sex Party",
-        "minutes": 41.2535,
-        "plays": 15,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5099,6 +4990,13 @@
         "title": "Renai Circulation (English Cover) [Full Version]",
         "artist": "Lizz Robinett",
         "minutes": 33.632,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "E. S. P.",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 33.46666666666667,
         "plays": 8,
         "percentageOfMinutes": 0.1
       },
@@ -5464,13 +5362,6 @@
         "artist": "beabadoobee",
         "minutes": 25.1132,
         "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "E. S. P.",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 25.1,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -9363,923 +9254,292 @@
       {
         "title": "\u9769\u547d\u9053\u4e2d - On The Way",
         "artist": "AiNA THE END",
-        "minutes": 131.77866666666668,
-        "plays": 40,
-        "percentageOfMinutes": 25.8
+        "minutes": 138.3676,
+        "plays": 42,
+        "percentageOfMinutes": 19.6
       },
       {
         "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
         "artist": "Creepy Nuts",
-        "minutes": 108.28183333333334,
-        "plays": 35,
-        "percentageOfMinutes": 21.2
+        "minutes": 114.46936666666667,
+        "plays": 37,
+        "percentageOfMinutes": 16.2
+      },
+      {
+        "title": "Whistle For The Choir",
+        "artist": "The Fratellis",
+        "minutes": 28.7804,
+        "plays": 8,
+        "percentageOfMinutes": 4.1
       },
       {
         "title": "LOST IN PARADISE",
         "artist": "ALI",
         "minutes": 27.3305,
         "plays": 5,
-        "percentageOfMinutes": 5.4
-      },
-      {
-        "title": "Whistle For The Choir",
-        "artist": "The Fratellis",
-        "minutes": 21.5853,
-        "plays": 6,
-        "percentageOfMinutes": 4.2
+        "percentageOfMinutes": 3.9
       },
       {
         "title": "KICK BACK",
         "artist": "Kenshi Yonezu",
         "minutes": 19.3495,
         "plays": 6,
-        "percentageOfMinutes": 3.8
+        "percentageOfMinutes": 2.7
+      },
+      {
+        "title": "She's Not Gone Yet but She's Leaving",
+        "artist": "The Fratellis",
+        "minutes": 19.183333333333334,
+        "plays": 5,
+        "percentageOfMinutes": 2.7
+      },
+      {
+        "title": "RAINBOW",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 18.68,
+        "plays": 3,
+        "percentageOfMinutes": 2.6
       },
       {
         "title": "AIZO",
         "artist": "King Gnu",
         "minutes": 17.988166666666668,
         "plays": 5,
-        "percentageOfMinutes": 3.5
+        "percentageOfMinutes": 2.5
+      },
+      {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 17.0853,
+        "plays": 3,
+        "percentageOfMinutes": 2.4
+      },
+      {
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 15.85,
+        "plays": 3,
+        "percentageOfMinutes": 2.2
       },
       {
         "title": "99",
         "artist": "MOB CHOIR",
         "minutes": 15.825733333333334,
         "plays": 4,
-        "percentageOfMinutes": 3.1
+        "percentageOfMinutes": 2.2
       },
       {
         "title": "Baby Fratelli",
         "artist": "The Fratellis",
         "minutes": 15.807066666666667,
         "plays": 4,
-        "percentageOfMinutes": 3.1
+        "percentageOfMinutes": 2.2
       },
       {
         "title": "SPECIALZ",
         "artist": "King Gnu",
         "minutes": 15.590466666666666,
         "plays": 4,
-        "percentageOfMinutes": 3.1
+        "percentageOfMinutes": 2.2
       },
       {
-        "title": "She's Not Gone Yet but She's Leaving",
+        "title": "Henrietta",
         "artist": "The Fratellis",
-        "minutes": 15.346666666666666,
+        "minutes": 14.1084,
         "plays": 4,
-        "percentageOfMinutes": 3.0
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "title": "For The Girl",
+        "artist": "The Fratellis",
+        "minutes": 13.92775,
+        "plays": 5,
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "title": "READY TO FLY",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 13.900433333333334,
+        "plays": 2,
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "title": "Ole Black 'n' Blue Eyes",
+        "artist": "The Fratellis",
+        "minutes": 12.955533333333333,
+        "plays": 4,
+        "percentageOfMinutes": 1.8
       },
       {
         "title": "IRIS OUT",
         "artist": "Kenshi Yonezu",
         "minutes": 12.631083333333333,
         "plays": 5,
-        "percentageOfMinutes": 2.5
+        "percentageOfMinutes": 1.8
       },
       {
         "title": "Creepin Up The Backstairs",
         "artist": "The Fratellis",
         "minutes": 12.417733333333333,
         "plays": 4,
-        "percentageOfMinutes": 2.4
+        "percentageOfMinutes": 1.8
       },
       {
-        "title": "For The Girl",
-        "artist": "The Fratellis",
-        "minutes": 11.1422,
-        "plays": 4,
-        "percentageOfMinutes": 2.2
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 11.733766666666666,
+        "plays": 2,
+        "percentageOfMinutes": 1.7
       },
       {
-        "title": "Henrietta",
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 11.666666666666666,
+        "plays": 2,
+        "percentageOfMinutes": 1.6
+      },
+      {
+        "title": "SAMBA PATI",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 11.486666666666666,
+        "plays": 2,
+        "percentageOfMinutes": 1.6
+      },
+      {
+        "title": "Chelsea Dagger",
         "artist": "The Fratellis",
-        "minutes": 10.5813,
+        "minutes": 10.75865,
         "plays": 3,
-        "percentageOfMinutes": 2.1
+        "percentageOfMinutes": 1.5
       },
       {
-        "title": "Ole Black 'n' Blue Eyes",
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 10.333333333333334,
+        "plays": 2,
+        "percentageOfMinutes": 1.5
+      },
+      {
+        "title": "JUST THE WAY YOU ARE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 10.2911,
+        "plays": 2,
+        "percentageOfMinutes": 1.5
+      },
+      {
+        "title": "Flathead",
         "artist": "The Fratellis",
-        "minutes": 9.71665,
+        "minutes": 9.872,
         "plays": 3,
-        "percentageOfMinutes": 1.9
+        "percentageOfMinutes": 1.4
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 9.62865,
+        "plays": 3,
+        "percentageOfMinutes": 1.4
       },
       {
         "title": "departure!",
         "artist": "Masatoshi Ono",
         "minutes": 8.583966666666667,
         "plays": 2,
-        "percentageOfMinutes": 1.7
-      },
-      {
-        "title": "Baby Don't You Lie to Me!",
-        "artist": "The Fratellis",
-        "minutes": 7.592866666666667,
-        "plays": 2,
-        "percentageOfMinutes": 1.5
-      },
-      {
-        "title": "Chelsea Dagger",
-        "artist": "The Fratellis",
-        "minutes": 7.172433333333333,
-        "plays": 2,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "title": "Thief",
-        "artist": "The Fratellis",
-        "minutes": 6.924433333333333,
-        "plays": 2,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "title": "Flathead",
-        "artist": "The Fratellis",
-        "minutes": 6.581333333333333,
-        "plays": 2,
-        "percentageOfMinutes": 1.3
-      },
-      {
-        "title": "Jane!",
-        "artist": "The Long Faces",
-        "minutes": 6.232866666666666,
-        "plays": 2,
         "percentageOfMinutes": 1.2
-      },
-      {
-        "title": "The Adults Are Talking",
-        "artist": "The Strokes",
-        "minutes": 5.150883333333334,
-        "plays": 1,
-        "percentageOfMinutes": 1.0
       },
       {
         "title": "Puppy Princess",
         "artist": "Hot Freaks",
-        "minutes": 4.262216666666666,
-        "plays": 1,
-        "percentageOfMinutes": 0.8
-      },
-      {
-        "title": "Harvey",
-        "artist": "Her's",
-        "minutes": 3.519416666666667,
-        "plays": 1,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "Using You",
-        "artist": "Mars Argo",
-        "minutes": 3.4728666666666665,
-        "plays": 1,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "My Friend John",
-        "artist": "The Fratellis",
-        "minutes": 3.03955,
-        "plays": 1,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Bones",
-        "artist": "The Rills",
-        "minutes": 2.928,
-        "plays": 1,
-        "percentageOfMinutes": 0.6
-      }
-    ],
-    "month": [
-      {
-        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
-        "artist": "AiNA THE END",
-        "minutes": 131.77866666666668,
-        "plays": 40,
-        "percentageOfMinutes": 4.9
-      },
-      {
-        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
-        "artist": "Creepy Nuts",
-        "minutes": 123.75066666666666,
-        "plays": 40,
-        "percentageOfMinutes": 4.6
-      },
-      {
-        "title": "Ole Black 'n' Blue Eyes",
-        "artist": "The Fratellis",
-        "minutes": 103.64426666666667,
-        "plays": 32,
-        "percentageOfMinutes": 3.9
-      },
-      {
-        "title": "She's Not Gone Yet but She's Leaving",
-        "artist": "The Fratellis",
-        "minutes": 99.75333333333333,
-        "plays": 26,
-        "percentageOfMinutes": 3.7
-      },
-      {
-        "title": "Henrietta",
-        "artist": "The Fratellis",
-        "minutes": 91.7046,
-        "plays": 26,
-        "percentageOfMinutes": 3.4
-      },
-      {
-        "title": "Chelsea Dagger",
-        "artist": "The Fratellis",
-        "minutes": 86.0692,
-        "plays": 24,
-        "percentageOfMinutes": 3.2
-      },
-      {
-        "title": "Whistle For The Choir",
-        "artist": "The Fratellis",
-        "minutes": 82.74365,
-        "plays": 23,
-        "percentageOfMinutes": 3.1
-      },
-      {
-        "title": "Creepin Up The Backstairs",
-        "artist": "The Fratellis",
-        "minutes": 80.71526666666666,
-        "plays": 26,
-        "percentageOfMinutes": 3.0
-      },
-      {
-        "title": "Baby Fratelli",
-        "artist": "The Fratellis",
-        "minutes": 79.03533333333333,
-        "plays": 20,
-        "percentageOfMinutes": 3.0
-      },
-      {
-        "title": "Baby Don't You Lie to Me!",
-        "artist": "The Fratellis",
-        "minutes": 75.92866666666667,
-        "plays": 20,
-        "percentageOfMinutes": 2.8
-      },
-      {
-        "title": "Flathead",
-        "artist": "The Fratellis",
-        "minutes": 72.39466666666667,
-        "plays": 22,
-        "percentageOfMinutes": 2.7
-      },
-      {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 70.6101,
-        "plays": 22,
-        "percentageOfMinutes": 2.6
-      },
-      {
-        "title": "Thief",
-        "artist": "The Fratellis",
-        "minutes": 69.24433333333333,
-        "plays": 20,
-        "percentageOfMinutes": 2.6
-      },
-      {
-        "title": "My Friend John",
-        "artist": "The Fratellis",
-        "minutes": 60.791,
-        "plays": 20,
-        "percentageOfMinutes": 2.3
-      },
-      {
-        "title": "For The Girl",
-        "artist": "The Fratellis",
-        "minutes": 58.49655,
-        "plays": 21,
-        "percentageOfMinutes": 2.2
-      },
-      {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 51.2559,
-        "plays": 9,
-        "percentageOfMinutes": 1.9
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 46.666666666666664,
-        "plays": 8,
-        "percentageOfMinutes": 1.8
-      },
-      {
-        "title": "Walken",
-        "artist": "Wilco",
-        "minutes": 44.36,
-        "plays": 10,
-        "percentageOfMinutes": 1.7
-      },
-      {
-        "title": "RAINBOW",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 43.586666666666666,
-        "plays": 7,
-        "percentageOfMinutes": 1.6
-      },
-      {
-        "title": "Bones",
-        "artist": "The Rills",
-        "minutes": 38.064,
-        "plays": 13,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "title": "SPEED OF LOVE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 36.983333333333334,
-        "plays": 7,
-        "percentageOfMinutes": 1.4
-      },
-      {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 35.2013,
-        "plays": 6,
-        "percentageOfMinutes": 1.3
-      },
-      {
-        "title": "SAMBA PATI",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 34.46,
-        "plays": 6,
-        "percentageOfMinutes": 1.3
-      },
-      {
-        "title": "IRIS OUT",
-        "artist": "Kenshi Yonezu",
-        "minutes": 32.84081666666667,
-        "plays": 13,
-        "percentageOfMinutes": 1.2
-      },
-      {
-        "title": "LOST IN PARADISE",
-        "artist": "ALI",
-        "minutes": 32.7966,
-        "plays": 6,
-        "percentageOfMinutes": 1.2
-      },
-      {
-        "title": "SUNDROPS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 31.0,
-        "plays": 6,
-        "percentageOfMinutes": 1.2
-      },
-      {
-        "title": "JUST THE WAY YOU ARE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 30.8733,
-        "plays": 6,
-        "percentageOfMinutes": 1.2
-      },
-      {
-        "title": "AN INSATIABLE HIGH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 30.45065,
-        "plays": 3,
-        "percentageOfMinutes": 1.1
-      },
-      {
-        "title": "KICK BACK",
-        "artist": "Kenshi Yonezu",
-        "minutes": 29.02425,
-        "plays": 9,
-        "percentageOfMinutes": 1.1
-      },
-      {
-        "title": "BLUE CURACAO",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 27.3555,
-        "plays": 5,
-        "percentageOfMinutes": 1.0
-      },
-      {
-        "title": "BLUE LAGOON",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 25.416666666666668,
-        "plays": 5,
-        "percentageOfMinutes": 1.0
-      },
-      {
-        "title": "MALIBU",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 25.0,
-        "plays": 4,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "Jane!",
-        "artist": "The Long Faces",
-        "minutes": 24.931466666666665,
-        "plays": 8,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 24.5342,
-        "plays": 4,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "PALM STREET",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 24.0,
-        "plays": 6,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "BELEZA PULA",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 23.65065,
-        "plays": 3,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "BRASILIAN SKIES",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 23.5342,
-        "plays": 4,
-        "percentageOfMinutes": 0.9
-      },
-      {
-        "title": "I REMEMBER YOU",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 21.800866666666668,
-        "plays": 4,
-        "percentageOfMinutes": 0.8
-      },
-      {
-        "title": "AIZO",
-        "artist": "King Gnu",
-        "minutes": 21.5858,
-        "plays": 6,
-        "percentageOfMinutes": 0.8
-      },
-      {
-        "title": "READY TO FLY",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 20.85065,
-        "plays": 3,
-        "percentageOfMinutes": 0.8
-      },
-      {
-        "title": "Taking What's Not Yours",
-        "artist": "TV Girl",
-        "minutes": 20.565,
-        "plays": 6,
-        "percentageOfMinutes": 0.8
-      },
-      {
-        "title": "99",
-        "artist": "MOB CHOIR",
-        "minutes": 19.782166666666665,
-        "plays": 5,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "NIGHTS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 19.60086666666667,
-        "plays": 4,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "THAT'S THE WAY OF THE WORLD",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 18.73,
-        "plays": 3,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "SWEET AGNES",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 18.667533333333335,
-        "plays": 4,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "A Fair Wind",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 18.2,
-        "plays": 4,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "Cry Baby Cry",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 17.1804,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "OH! TENGO SUERTE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 16.8444,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "GOOD (BAD?) OLD DAYS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 16.3,
-        "plays": 3,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "I REMEMBER CLIFFORD",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 16.25065,
-        "plays": 3,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "SPECIALZ",
-        "artist": "King Gnu",
-        "minutes": 15.590466666666666,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "TAJ MAHAL",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 15.41665,
-        "plays": 3,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "RADIO RIO",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 15.3333,
-        "plays": 3,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "FINGER DANCIN\u2019",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 15.047066666666666,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Anjela",
-        "artist": "TV Girl",
-        "minutes": 14.939533333333333,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "GASCON COCKTAIL",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 14.866666666666667,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "STRAIGHTFROMYOURHEART",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 14.795533333333333,
-        "plays": 4,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Laura",
-        "artist": "TV Girl",
-        "minutes": 14.3596,
-        "plays": 4,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "Chill Me Out",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 13.85,
-        "plays": 3,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "\u4f0a\u8c46\u7518\u590f\u7d0d\u8c46\u58f2\u308a",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 13.633333333333333,
+        "minutes": 8.524433333333333,
         "plays": 2,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "\u30b5\u30e8\u30ca\u30e9\u30fb\u30fb\u30fb\u30fb\u30fb\u30fbFUJI\u3055\u3093",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 13.4,
-        "plays": 3,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "\u30c8\u30fc\u30ad\u30e7\u30fc\u30ec\u30ae\u30fc",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 13.01665,
-        "plays": 3,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "departure!",
-        "artist": "Masatoshi Ono",
-        "minutes": 12.87595,
-        "plays": 3,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "MAMBO MAGIC",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 12.033766666666667,
-        "plays": 2,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "Natalie Wood",
-        "artist": "TV Girl",
-        "minutes": 12.00615,
-        "plays": 3,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "MAMBO NO. 5 (DISCO DANGO)",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 11.95065,
-        "plays": 3,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "MY SECRET BEACH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 11.8913,
-        "plays": 3,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Not Allowed",
-        "artist": "TV Girl",
-        "minutes": 11.190933333333334,
-        "plays": 4,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 11.1,
-        "plays": 3,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Mansion Party",
-        "artist": "Ninja Sex Party",
-        "minutes": 11.000933333333334,
-        "plays": 4,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "PLASTIC TEARS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 10.64,
-        "plays": 3,
-        "percentageOfMinutes": 0.4
+        "percentageOfMinutes": 1.2
       },
       {
         "title": "E. S. P.",
         "artist": "Masayoshi Takanaka",
         "minutes": 8.366666666666667,
         "plays": 2,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 1.2
       },
       {
-        "title": "Mistress Mabel - Video",
+        "title": "Baby Don't You Lie to Me!",
         "artist": "The Fratellis",
-        "minutes": 7.741033333333333,
+        "minutes": 7.592866666666667,
         "plays": 2,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 1.1
       },
       {
-        "title": "The Blonde",
-        "artist": "TV Girl",
-        "minutes": 7.592,
+        "title": "Using You",
+        "artist": "Mars Argo",
+        "minutes": 6.945733333333333,
         "plays": 2,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 1.0
       },
       {
-        "title": "STAR WARS SAMBA",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 7.5004333333333335,
+        "title": "Thief",
+        "artist": "The Fratellis",
+        "minutes": 6.924433333333333,
         "plays": 2,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 1.0
       },
       {
-        "title": "\u8703\u6c17\u697c\u306e\u5cf6\u3078",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 7.266666666666667,
+        "title": "Jane!",
+        "artist": "The Long Faces",
+        "minutes": 6.232866666666666,
         "plays": 2,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 0.9
       },
       {
-        "title": "Hate Yourself",
-        "artist": "TV Girl",
-        "minutes": 7.125333333333334,
+        "title": "Bones",
+        "artist": "The Rills",
+        "minutes": 5.856,
         "plays": 2,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "Arabella",
-        "artist": "Arctic Monkeys",
-        "minutes": 6.911866666666667,
-        "plays": 2,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "ALONE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 5.683333333333334,
-        "plays": 1,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.8
       },
       {
         "title": "The Adults Are Talking",
         "artist": "The Strokes",
         "minutes": 5.150883333333334,
         "plays": 1,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.7
       },
       {
-        "title": "Puppy Princess",
-        "artist": "Hot Freaks",
-        "minutes": 4.262216666666666,
-        "plays": 1,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "Summer 2000 Baby",
+        "title": "Anjela",
         "artist": "TV Girl",
-        "minutes": 4.040166666666667,
+        "minutes": 3.7348833333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "I'll Be Faithful",
-        "artist": "TV Girl",
-        "minutes": 3.933333333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Loving Machine",
-        "artist": "TV Girl",
-        "minutes": 3.783333333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Crying Lightning",
-        "artist": "Arctic Monkeys",
-        "minutes": 3.7471,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Come When You Call",
-        "artist": "TV Girl",
-        "minutes": 3.6424333333333334,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "COLORS",
-        "artist": "FLOW",
-        "minutes": 3.64155,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Lovers Rock",
-        "artist": "TV Girl",
-        "minutes": 3.5653333333333332,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.5
       },
       {
         "title": "Harvey",
         "artist": "Her's",
         "minutes": 3.519416666666667,
         "plays": 1,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.5
       },
       {
-        "title": "Birds Dont Sing",
-        "artist": "TV Girl",
-        "minutes": 3.4891,
+        "title": "My Friend John",
+        "artist": "The Fratellis",
+        "minutes": 3.03955,
         "plays": 1,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.4
       },
       {
-        "title": "Using You",
-        "artist": "Mars Argo",
-        "minutes": 3.4728666666666665,
+        "title": "Mansion Party",
+        "artist": "Ninja Sex Party",
+        "minutes": 2.7502333333333335,
         "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Till You Tell Me to Leave",
-        "artist": "TV Girl",
-        "minutes": 3.4437166666666665,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "She Smokes in Bed",
-        "artist": "TV Girl",
-        "minutes": 3.4076833333333334,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Louise",
-        "artist": "TV Girl",
-        "minutes": 3.240883333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "MAMBO JAMBO",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 3.183333333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Grapes Upon the Vine",
-        "artist": "TV Girl",
-        "minutes": 3.1333333333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Pantyhose",
-        "artist": "TV Girl",
-        "minutes": 2.9502166666666665,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Fluorescent Adolescent",
-        "artist": "Arctic Monkeys",
-        "minutes": 2.89155,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Pretty Boy",
-        "artist": "TV Girl",
-        "minutes": 2.7666666666666666,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Daughter of a Cop",
-        "artist": "TV Girl",
-        "minutes": 2.5573333333333332,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Lo on the Hi-Way",
-        "artist": "Jordana",
-        "minutes": 2.3625,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Sleeping with the Enemy",
-        "artist": "TV Girl",
-        "minutes": 2.2492,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Messy Hair",
-        "artist": "TV Girl",
-        "minutes": 1.9333333333333333,
-        "plays": 1,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.4
       }
     ],
+    "month": [],
     "year": [
       {
         "title": "Taking What's Not Yours",
         "artist": "TV Girl",
         "minutes": 723.2025,
         "plays": 211,
-        "percentageOfMinutes": 2.4
+        "percentageOfMinutes": 2.3
       },
       {
         "title": "Amoeba",
@@ -10333,8 +9593,8 @@
       {
         "title": "She's Not Gone Yet but She's Leaving",
         "artist": "The Fratellis",
-        "minutes": 283.91333333333336,
-        "plays": 74,
+        "minutes": 287.75,
+        "plays": 75,
         "percentageOfMinutes": 0.9
       },
       {
@@ -10356,6 +9616,13 @@
         "artist": "Arctic Monkeys",
         "minutes": 250.62275,
         "plays": 105,
+        "percentageOfMinutes": 0.8
+      },
+      {
+        "title": "READY TO FLY",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 250.2078,
+        "plays": 36,
         "percentageOfMinutes": 0.8
       },
       {
@@ -10394,17 +9661,10 @@
         "percentageOfMinutes": 0.8
       },
       {
-        "title": "READY TO FLY",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 236.30736666666667,
-        "plays": 34,
-        "percentageOfMinutes": 0.8
-      },
-      {
         "title": "Whistle For The Choir",
         "artist": "The Fratellis",
-        "minutes": 233.84075,
-        "plays": 65,
+        "minutes": 241.03585,
+        "plays": 67,
         "percentageOfMinutes": 0.8
       },
       {
@@ -10422,17 +9682,17 @@
         "percentageOfMinutes": 0.7
       },
       {
+        "title": "Bones",
+        "artist": "The Rills",
+        "minutes": 219.6,
+        "plays": 75,
+        "percentageOfMinutes": 0.7
+      },
+      {
         "title": "Teddy Picker",
         "artist": "Arctic Monkeys",
         "minutes": 216.864,
         "plays": 81,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "Bones",
-        "artist": "The Rills",
-        "minutes": 216.672,
-        "plays": 74,
         "percentageOfMinutes": 0.7
       },
       {
@@ -10450,17 +9710,17 @@
         "percentageOfMinutes": 0.7
       },
       {
+        "title": "Ole Black 'n' Blue Eyes",
+        "artist": "The Fratellis",
+        "minutes": 210.52741666666665,
+        "plays": 65,
+        "percentageOfMinutes": 0.7
+      },
+      {
         "title": "Natalie Wood",
         "artist": "TV Girl",
         "minutes": 208.1066,
         "plays": 52,
-        "percentageOfMinutes": 0.7
-      },
-      {
-        "title": "Ole Black 'n' Blue Eyes",
-        "artist": "The Fratellis",
-        "minutes": 207.28853333333333,
-        "plays": 64,
         "percentageOfMinutes": 0.7
       },
       {
@@ -10473,22 +9733,22 @@
       {
         "title": "Flathead",
         "artist": "The Fratellis",
-        "minutes": 197.44,
-        "plays": 60,
+        "minutes": 200.73066666666668,
+        "plays": 61,
         "percentageOfMinutes": 0.6
       },
       {
         "title": "Anjela",
         "artist": "TV Girl",
-        "minutes": 194.21393333333333,
-        "plays": 52,
+        "minutes": 197.94881666666666,
+        "plays": 53,
         "percentageOfMinutes": 0.6
       },
       {
         "title": "Henrietta",
         "artist": "The Fratellis",
-        "minutes": 193.9905,
-        "plays": 55,
+        "minutes": 197.5176,
+        "plays": 56,
         "percentageOfMinutes": 0.6
       },
       {
@@ -10625,6 +9885,13 @@
         "percentageOfMinutes": 0.5
       },
       {
+        "title": "For The Girl",
+        "artist": "The Fratellis",
+        "minutes": 147.63415,
+        "plays": 53,
+        "percentageOfMinutes": 0.5
+      },
+      {
         "title": "Pretty Visitors",
         "artist": "Arctic Monkeys",
         "minutes": 147.004,
@@ -10639,10 +9906,10 @@
         "percentageOfMinutes": 0.5
       },
       {
-        "title": "For The Girl",
-        "artist": "The Fratellis",
-        "minutes": 144.8486,
-        "plays": 52,
+        "title": "Puppy Princess",
+        "artist": "Hot Freaks",
+        "minutes": 144.91536666666667,
+        "plays": 34,
         "percentageOfMinutes": 0.5
       },
       {
@@ -10653,11 +9920,11 @@
         "percentageOfMinutes": 0.5
       },
       {
-        "title": "Puppy Princess",
-        "artist": "Hot Freaks",
-        "minutes": 140.65315,
-        "plays": 33,
-        "percentageOfMinutes": 0.5
+        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
+        "artist": "AiNA THE END",
+        "minutes": 138.3676,
+        "plays": 42,
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "departure!",
@@ -10702,17 +9969,31 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
-        "artist": "AiNA THE END",
-        "minutes": 131.77866666666668,
-        "plays": 40,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "Not Allowed",
         "artist": "TV Girl",
         "minutes": 131.49346666666668,
         "plays": 47,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
+        "artist": "Creepy Nuts",
+        "minutes": 129.9382,
+        "plays": 42,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Chelsea Dagger",
+        "artist": "The Fratellis",
+        "minutes": 129.1038,
+        "plays": 36,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Using You",
+        "artist": "Mars Argo",
+        "minutes": 128.49606666666668,
+        "plays": 37,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10730,20 +10011,6 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Chelsea Dagger",
-        "artist": "The Fratellis",
-        "minutes": 125.51758333333333,
-        "plays": 35,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Using You",
-        "artist": "Mars Argo",
-        "minutes": 125.0232,
-        "plays": 36,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "Old Yellow Bricks",
         "artist": "Arctic Monkeys",
         "minutes": 124.75533333333334,
@@ -10758,17 +10025,17 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
-        "artist": "Creepy Nuts",
-        "minutes": 123.75066666666666,
-        "plays": 40,
-        "percentageOfMinutes": 0.4
-      },
-      {
         "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
         "artist": "Masayoshi Takanaka",
         "minutes": 122.671,
         "plays": 20,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 122.5,
+        "plays": 21,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10846,13 +10113,6 @@
         "artist": "TV Girl",
         "minutes": 110.925,
         "plays": 27,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 110.83333333333333,
-        "plays": 19,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10968,6 +10228,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 93.87013333333333,
+        "plays": 16,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "I REMEMBER YOU",
         "artist": "Masayoshi Takanaka",
         "minutes": 92.65368333333333,
@@ -11059,6 +10326,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 85.4265,
+        "plays": 15,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Glory of the Snow",
         "artist": "Clairo",
         "minutes": 85.416,
@@ -11094,13 +10368,6 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 82.13636666666666,
-        "plays": 14,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "It Almost Worked",
         "artist": "TV Girl",
         "minutes": 81.06666666666666,
@@ -11112,6 +10379,13 @@
         "artist": "Her's",
         "minutes": 80.94658333333334,
         "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 80.23875,
+        "plays": 25,
         "percentageOfMinutes": 0.3
       },
       {
@@ -11171,10 +10445,24 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "RAINBOW",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 74.72,
+        "plays": 12,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Dirty Imbecile - Revisited",
         "artist": "The Happy Fits",
         "minutes": 74.22866666666667,
         "plays": 20,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 73.96666666666667,
+        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11206,6 +10494,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 72.33333333333333,
+        "plays": 14,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Space Pirates",
         "artist": "Waterflame",
         "minutes": 71.858,
@@ -11234,13 +10529,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 70.6101,
-        "plays": 22,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "The Night in Question",
         "artist": "TV Girl",
         "minutes": 70.1,
@@ -11266,13 +10554,6 @@
         "artist": "TV Girl",
         "minutes": 69.44696666666667,
         "plays": 23,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 68.3412,
-        "plays": 12,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11311,6 +10592,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "SAMBA PATI",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 63.17666666666667,
+        "plays": 11,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Lovesick #1 (Misery)",
         "artist": "The Happy Fits",
         "minutes": 63.138,
@@ -11329,13 +10617,6 @@
         "artist": "Lady Gaga",
         "minutes": 62.2665,
         "plays": 15,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "SUNDROPS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 62.0,
-        "plays": 12,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11388,9 +10669,9 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "SPEED OF LOVE",
+        "title": "JUST THE WAY YOU ARE",
         "artist": "Masayoshi Takanaka",
-        "minutes": 58.11666666666667,
+        "minutes": 56.60105,
         "plays": 11,
         "percentageOfMinutes": 0.2
       },
@@ -11406,13 +10687,6 @@
         "artist": "Waterflame",
         "minutes": 56.0715,
         "plays": 30,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "RAINBOW",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 56.04,
-        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11469,13 +10743,6 @@
         "artist": "The Cardigans",
         "minutes": 51.7208,
         "plays": 16,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "SAMBA PATI",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 51.69,
-        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11570,13 +10837,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "JUST THE WAY YOU ARE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 46.30995,
-        "plays": 9,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "Loser",
         "artist": "Tame Impala",
         "minutes": 44.6138,
@@ -11588,6 +10848,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 44.10195,
         "plays": 9,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Mansion Party",
+        "artist": "Ninja Sex Party",
+        "minutes": 44.00373333333334,
+        "plays": 16,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11644,13 +10911,6 @@
         "artist": "Bo Burnham",
         "minutes": 41.39985,
         "plays": 9,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Mansion Party",
-        "artist": "Ninja Sex Party",
-        "minutes": 41.2535,
-        "plays": 15,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11797,6 +11057,13 @@
         "title": "Renai Circulation (English Cover) [Full Version]",
         "artist": "Lizz Robinett",
         "minutes": 33.632,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "E. S. P.",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 33.46666666666667,
         "plays": 8,
         "percentageOfMinutes": 0.1
       },
@@ -12197,13 +11464,6 @@
         "artist": "beabadoobee",
         "minutes": 25.1132,
         "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "E. S. P.",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 25.1,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12764,7 +12024,7 @@
         "artist": "Arctic Monkeys",
         "minutes": 15.4505,
         "plays": 5,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.0
       },
       {
         "title": "Greek Tragedy - Oliver Nelson TikTok Remix",
