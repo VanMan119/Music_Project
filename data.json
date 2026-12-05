@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T12:21:29.612317+00:00",
-    "lastUpdated": "December 04, 2026 - 12:21 PM UTC"
+    "generatedAt": "2026-12-05T05:31:26.037219+00:00",
+    "lastUpdated": "December 05, 2026 - 05:31 AM UTC"
   },
   "artists": {
     "total": [
@@ -9,7 +9,7 @@
         "name": "Arctic Monkeys",
         "minutes": 6942.4,
         "plays": 2165,
-        "percentageOfMinutes": 19.3
+        "percentageOfMinutes": 19.2
       },
       {
         "name": "TV Girl",
@@ -21,19 +21,19 @@
         "name": "beabadoobee",
         "minutes": 3436.86,
         "plays": 1102,
-        "percentageOfMinutes": 9.6
+        "percentageOfMinutes": 9.5
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 2911.7,
-        "plays": 547,
-        "percentageOfMinutes": 8.1
+        "minutes": 3008.81,
+        "plays": 565,
+        "percentageOfMinutes": 8.3
       },
       {
         "name": "The Happy Fits",
         "minutes": 2644.46,
         "plays": 808,
-        "percentageOfMinutes": 7.4
+        "percentageOfMinutes": 7.3
       },
       {
         "name": "Clairo",
@@ -49,9 +49,9 @@
       },
       {
         "name": "Royal Blood",
-        "minutes": 1120.91,
-        "plays": 329,
-        "percentageOfMinutes": 3.1
+        "minutes": 1152.54,
+        "plays": 338,
+        "percentageOfMinutes": 3.2
       },
       {
         "name": "Cage The Elephant",
@@ -81,7 +81,7 @@
         "name": "King Gnu",
         "minutes": 306.7,
         "plays": 84,
-        "percentageOfMinutes": 0.9
+        "percentageOfMinutes": 0.8
       },
       {
         "name": "Gwen Stefani",
@@ -1533,63 +1533,57 @@
     "lastWeek": [
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 174.69,
-        "plays": 32,
-        "percentageOfMinutes": 30.2
+        "minutes": 271.8,
+        "plays": 50,
+        "percentageOfMinutes": 48.6
       },
       {
         "name": "The Fratellis",
         "minutes": 114.28,
         "plays": 33,
-        "percentageOfMinutes": 19.8
-      },
-      {
-        "name": "AiNA THE END",
-        "minutes": 62.59,
-        "plays": 19,
-        "percentageOfMinutes": 10.8
-      },
-      {
-        "name": "Creepy Nuts",
-        "minutes": 55.69,
-        "plays": 18,
-        "percentageOfMinutes": 9.6
-      },
-      {
-        "name": "King Gnu",
-        "minutes": 29.68,
-        "plays": 8,
-        "percentageOfMinutes": 5.1
-      },
-      {
-        "name": "Kenshi Yonezu",
-        "minutes": 26.23,
-        "plays": 9,
-        "percentageOfMinutes": 4.5
-      },
-      {
-        "name": "ALI",
-        "minutes": 21.86,
-        "plays": 4,
-        "percentageOfMinutes": 3.8
+        "percentageOfMinutes": 20.4
       },
       {
         "name": "Royal Blood",
-        "minutes": 16.17,
-        "plays": 5,
-        "percentageOfMinutes": 2.8
+        "minutes": 47.8,
+        "plays": 14,
+        "percentageOfMinutes": 8.5
       },
       {
         "name": "Arctic Monkeys",
         "minutes": 14.14,
         "plays": 4,
+        "percentageOfMinutes": 2.5
+      },
+      {
+        "name": "AiNA THE END",
+        "minutes": 13.18,
+        "plays": 4,
         "percentageOfMinutes": 2.4
       },
       {
-        "name": "MOB CHOIR",
-        "minutes": 11.87,
+        "name": "Creepy Nuts",
+        "minutes": 12.38,
+        "plays": 4,
+        "percentageOfMinutes": 2.2
+      },
+      {
+        "name": "King Gnu",
+        "minutes": 11.39,
         "plays": 3,
-        "percentageOfMinutes": 2.1
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "name": "ALI",
+        "minutes": 10.93,
+        "plays": 2,
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "name": "Kenshi Yonezu",
+        "minutes": 8.98,
+        "plays": 3,
+        "percentageOfMinutes": 1.6
       },
       {
         "name": "Hot Freaks",
@@ -1607,7 +1601,7 @@
         "name": "The Happy Fits",
         "minutes": 6.47,
         "plays": 2,
-        "percentageOfMinutes": 1.1
+        "percentageOfMinutes": 1.2
       },
       {
         "name": "The Long Faces",
@@ -1625,13 +1619,19 @@
         "name": "Masatoshi Ono",
         "minutes": 4.29,
         "plays": 1,
+        "percentageOfMinutes": 0.8
+      },
+      {
+        "name": "MOB CHOIR",
+        "minutes": 3.96,
+        "plays": 1,
         "percentageOfMinutes": 0.7
       },
       {
         "name": "TV Girl",
         "minutes": 3.73,
         "plays": 1,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.7
       },
       {
         "name": "Her's",
@@ -1655,27 +1655,27 @@
     "month": [
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 35.67,
-        "plays": 6,
-        "percentageOfMinutes": 49.2
+        "minutes": 139.01,
+        "plays": 25,
+        "percentageOfMinutes": 67.0
       },
       {
         "name": "Royal Blood",
-        "minutes": 16.17,
-        "plays": 5,
-        "percentageOfMinutes": 22.3
+        "minutes": 47.8,
+        "plays": 14,
+        "percentageOfMinutes": 23.0
       },
       {
         "name": "Arctic Monkeys",
         "minutes": 14.14,
         "plays": 4,
-        "percentageOfMinutes": 19.5
+        "percentageOfMinutes": 6.8
       },
       {
         "name": "The Happy Fits",
         "minutes": 6.47,
         "plays": 2,
-        "percentageOfMinutes": 8.9
+        "percentageOfMinutes": 3.1
       }
     ],
     "year": [
@@ -1683,31 +1683,31 @@
         "name": "Arctic Monkeys",
         "minutes": 6915.95,
         "plays": 2158,
-        "percentageOfMinutes": 22.3
+        "percentageOfMinutes": 22.2
       },
       {
         "name": "TV Girl",
         "minutes": 5662.97,
         "plays": 1649,
-        "percentageOfMinutes": 18.3
+        "percentageOfMinutes": 18.2
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 2899.93,
-        "plays": 545,
-        "percentageOfMinutes": 9.4
+        "minutes": 2997.05,
+        "plays": 563,
+        "percentageOfMinutes": 9.6
       },
       {
         "name": "Clairo",
         "minutes": 2371.69,
         "plays": 662,
-        "percentageOfMinutes": 7.7
+        "percentageOfMinutes": 7.6
       },
       {
         "name": "The Fratellis",
         "minutes": 2249.34,
         "plays": 650,
-        "percentageOfMinutes": 7.3
+        "percentageOfMinutes": 7.2
       },
       {
         "name": "beabadoobee",
@@ -1723,9 +1723,9 @@
       },
       {
         "name": "Royal Blood",
-        "minutes": 936.23,
-        "plays": 274,
-        "percentageOfMinutes": 3.0
+        "minutes": 967.87,
+        "plays": 283,
+        "percentageOfMinutes": 3.1
       },
       {
         "name": "Jordana",
@@ -2295,7 +2295,7 @@
         "name": "Muse",
         "minutes": 15.54,
         "plays": 4,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.0
       },
       {
         "name": "The Wombats",
@@ -3207,7 +3207,7 @@
         "artist": "Arctic Monkeys",
         "minutes": 306.4554,
         "plays": 108,
-        "percentageOfMinutes": 0.9
+        "percentageOfMinutes": 0.8
       },
       {
         "title": "She's Not Gone Yet but She's Leaving",
@@ -3368,7 +3368,7 @@
         "artist": "TV Girl",
         "minutes": 197.94881666666666,
         "plays": 53,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.5
       },
       {
         "title": "Beaches",
@@ -3623,6 +3623,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 134.16666666666666,
+        "plays": 23,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Echo",
         "artist": "Clairo",
         "minutes": 134.08091666666667,
@@ -3665,6 +3672,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 128.80455,
+        "plays": 21,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Using You",
         "artist": "Mars Argo",
         "minutes": 128.49606666666668,
@@ -3672,11 +3686,18 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "OH! TENGO SUERTE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 126.333,
+        "plays": 30,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Terrapin",
         "artist": "Clairo",
         "minutes": 126.2023,
         "plays": 42,
-        "percentageOfMinutes": 0.4
+        "percentageOfMinutes": 0.3
       },
       {
         "title": "KICK BACK",
@@ -3697,27 +3718,6 @@
         "artist": "Clairo",
         "minutes": 124.0646,
         "plays": 33,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.671,
-        "plays": 20,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.5,
-        "plays": 21,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "OH! TENGO SUERTE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.1219,
-        "plays": 29,
         "percentageOfMinutes": 0.3
       },
       {
@@ -3896,6 +3896,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 102.5118,
+        "plays": 18,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Grow Back",
         "artist": "The Happy Fits",
         "minutes": 101.81333333333333,
@@ -3914,6 +3921,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 99.79431666666666,
         "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 99.73701666666666,
+        "plays": 17,
         "percentageOfMinutes": 0.3
       },
       {
@@ -4001,13 +4015,6 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 93.87013333333333,
-        "plays": 16,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "Worth It",
         "artist": "beabadoobee",
         "minutes": 93.85028333333334,
@@ -4050,18 +4057,18 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 91.1216,
-        "plays": 16,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "I'll Be Faithful",
         "artist": "TV Girl",
         "minutes": 90.46666666666667,
         "plays": 23,
         "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 89.81666666666666,
+        "plays": 17,
+        "percentageOfMinutes": 0.2
       },
       {
         "title": "Tired",
@@ -4176,17 +4183,17 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "SPEED OF LOVE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 84.53333333333333,
-        "plays": 16,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "Cynical One",
         "artist": "TV Girl",
         "minutes": 84.5225,
         "plays": 25,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 83.4483,
+        "plays": 26,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4229,13 +4236,6 @@
         "artist": "beabadoobee",
         "minutes": 80.3,
         "plays": 30,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 80.23875,
-        "plays": 25,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4442,6 +4442,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "JUST THE WAY YOU ARE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 66.89215,
+        "plays": 13,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Sleeping with the Enemy",
         "artist": "TV Girl",
         "minutes": 65.2268,
@@ -4505,6 +4512,20 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "She's Creeping",
+        "artist": "Royal Blood",
+        "minutes": 61.1718,
+        "plays": 18,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "AN INSATIABLE HIGH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 60.9013,
+        "plays": 6,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Wanna Start A Band?",
         "artist": "Sleigh Bells",
         "minutes": 60.8251,
@@ -4554,6 +4575,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "Typhoons",
+        "artist": "Royal Blood",
+        "minutes": 59.23325,
+        "plays": 15,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Talk to Strangers",
         "artist": "TV Girl",
         "minutes": 59.231,
@@ -4575,24 +4603,17 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "She's Creeping",
-        "artist": "Royal Blood",
-        "minutes": 57.77336666666667,
-        "plays": 17,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "JUST THE WAY YOU ARE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 56.60105,
-        "plays": 11,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "How Was Your Day?",
         "artist": "beabadoobee",
         "minutes": 56.33853333333333,
         "plays": 13,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "MALIBU",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 56.25,
+        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4635,13 +4656,6 @@
         "artist": "The Happy Fits",
         "minutes": 55.48655,
         "plays": 21,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "Typhoons",
-        "artist": "Royal Blood",
-        "minutes": 55.28436666666666,
-        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4715,24 +4729,10 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "AN INSATIABLE HIGH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 50.751083333333334,
-        "plays": 5,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Mad Visions",
         "artist": "Royal Blood",
         "minutes": 50.492266666666666,
         "plays": 16,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "MALIBU",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 50.0,
-        "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4754,6 +4754,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 49.13333333333333,
         "plays": 11,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "GOOD (BAD?) OLD DAYS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 48.9,
+        "plays": 9,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4827,13 +4834,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "GOOD (BAD?) OLD DAYS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 43.46666666666667,
-        "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Lights Out",
         "artist": "Royal Blood",
         "minutes": 43.344766666666665,
@@ -4880,6 +4880,13 @@
         "artist": "The Happy Fits",
         "minutes": 41.09493333333333,
         "plays": 16,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 40.7,
+        "plays": 11,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4932,6 +4939,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Limbo",
+        "artist": "Royal Blood",
+        "minutes": 39.07906666666667,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Shiner In The Dark",
         "artist": "Royal Blood",
         "minutes": 38.10565,
@@ -4953,6 +4967,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Honeybrains",
+        "artist": "Royal Blood",
+        "minutes": 37.3694,
+        "plays": 12,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Backstabber",
         "artist": "Kesha",
         "minutes": 37.368,
@@ -4967,10 +4988,10 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
+        "title": "MAMBO MAGIC",
         "artist": "Masayoshi Takanaka",
-        "minutes": 37.0,
-        "plays": 10,
+        "minutes": 36.1013,
+        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -4995,24 +5016,17 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Million and One",
+        "artist": "Royal Blood",
+        "minutes": 34.50306666666667,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "This Love",
         "artist": "Maroon 5",
         "minutes": 34.36666666666667,
         "plays": 10,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Honeybrains",
-        "artist": "Royal Blood",
-        "minutes": 34.25528333333333,
-        "plays": 11,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Limbo",
-        "artist": "Royal Blood",
-        "minutes": 34.194183333333335,
-        "plays": 7,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5156,13 +5170,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Million and One",
-        "artist": "Royal Blood",
-        "minutes": 30.190183333333334,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Everyone\u2019s A Guru Now",
         "artist": "Saint Motel",
         "minutes": 30.1659,
@@ -5181,13 +5188,6 @@
         "artist": "Melanie Martinez",
         "minutes": 30.085333333333335,
         "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "MAMBO MAGIC",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 30.084416666666666,
-        "plays": 5,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5254,6 +5254,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "PLASTIC TEARS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 28.373333333333335,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Pull Me Through",
         "artist": "Royal Blood",
         "minutes": 28.3062,
@@ -5272,6 +5279,13 @@
         "artist": "bbno$",
         "minutes": 28.07133333333333,
         "plays": 13,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Boilermaker",
+        "artist": "Royal Blood",
+        "minutes": 27.930666666666667,
+        "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5366,6 +5380,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "How Many More Times",
+        "artist": "Royal Blood",
+        "minutes": 25.553066666666666,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Hot Mess",
         "artist": "Friday Pilots Club",
         "minutes": 25.44173333333333,
@@ -5422,23 +5443,9 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "PLASTIC TEARS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 24.826666666666668,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Entropy (2014 Original)",
         "artist": "Awkward Marina",
         "minutes": 24.603366666666666,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Boilermaker",
-        "artist": "Royal Blood",
-        "minutes": 24.439333333333334,
         "plays": 7,
         "percentageOfMinutes": 0.1
       },
@@ -5457,6 +5464,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "MY SECRET BEACH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 23.7826,
+        "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Bad Dream Baby",
         "artist": "Hippo Campus",
         "minutes": 23.753333333333334,
@@ -5468,6 +5482,13 @@
         "artist": "JT Music",
         "minutes": 23.6511,
         "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Loose Change",
+        "artist": "Royal Blood",
+        "minutes": 23.3979,
+        "plays": 9,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5510,13 +5531,6 @@
         "artist": "Waterflame",
         "minutes": 22.367583333333332,
         "plays": 13,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "How Many More Times",
-        "artist": "Royal Blood",
-        "minutes": 22.358933333333333,
-        "plays": 7,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5618,13 +5632,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Loose Change",
-        "artist": "Royal Blood",
-        "minutes": 20.798133333333332,
-        "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "One For The Road",
         "artist": "Arctic Monkeys",
         "minutes": 20.6051,
@@ -5671,13 +5678,6 @@
         "artist": "beabadoobee",
         "minutes": 19.98593333333333,
         "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "MY SECRET BEACH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 19.818833333333334,
-        "plays": 5,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5741,6 +5741,13 @@
         "artist": "Jamiroquai",
         "minutes": 19.113333333333333,
         "plays": 5,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Oblivion",
+        "artist": "Royal Blood",
+        "minutes": 18.81285,
+        "plays": 7,
         "percentageOfMinutes": 0.1
       },
       {
@@ -5860,13 +5867,6 @@
         "artist": "George Barnett",
         "minutes": 16.304333333333332,
         "plays": 5,
-        "percentageOfMinutes": 0.0
-      },
-      {
-        "title": "Oblivion",
-        "artist": "Royal Blood",
-        "minutes": 16.1253,
-        "plays": 6,
         "percentageOfMinutes": 0.0
       },
       {
@@ -9295,74 +9295,60 @@
     ],
     "lastWeek": [
       {
-        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
-        "artist": "AiNA THE END",
-        "minutes": 62.59486666666667,
-        "plays": 19,
-        "percentageOfMinutes": 10.8
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 34.1706,
+        "plays": 6,
+        "percentageOfMinutes": 6.1
       },
       {
-        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
-        "artist": "Creepy Nuts",
-        "minutes": 55.6878,
-        "plays": 18,
-        "percentageOfMinutes": 9.6
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 31.7,
+        "plays": 6,
+        "percentageOfMinutes": 5.7
       },
       {
         "title": "RAINBOW",
         "artist": "Masayoshi Takanaka",
         "minutes": 31.133333333333333,
         "plays": 5,
-        "percentageOfMinutes": 5.4
+        "percentageOfMinutes": 5.6
       },
       {
-        "title": "SPEED OF LOVE",
+        "title": "BREEZIN'",
         "artist": "Masayoshi Takanaka",
-        "minutes": 26.416666666666668,
-        "plays": 5,
-        "percentageOfMinutes": 4.6
-      },
-      {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 22.7804,
+        "minutes": 23.333333333333332,
         "plays": 4,
-        "percentageOfMinutes": 3.9
-      },
-      {
-        "title": "LOST IN PARADISE",
-        "artist": "ALI",
-        "minutes": 21.8644,
-        "plays": 4,
-        "percentageOfMinutes": 3.8
+        "percentageOfMinutes": 4.2
       },
       {
         "title": "Whistle For The Choir",
         "artist": "The Fratellis",
         "minutes": 21.5853,
         "plays": 6,
-        "percentageOfMinutes": 3.7
+        "percentageOfMinutes": 3.9
       },
       {
         "title": "READY TO FLY",
         "artist": "Masayoshi Takanaka",
         "minutes": 20.85065,
         "plays": 3,
-        "percentageOfMinutes": 3.6
+        "percentageOfMinutes": 3.7
       },
       {
-        "title": "AIZO",
-        "artist": "King Gnu",
-        "minutes": 17.988166666666668,
-        "plays": 5,
+        "title": "JUST THE WAY YOU ARE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 20.5822,
+        "plays": 4,
+        "percentageOfMinutes": 3.7
+      },
+      {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 17.60065,
+        "plays": 3,
         "percentageOfMinutes": 3.1
-      },
-      {
-        "title": "KICK BACK",
-        "artist": "Kenshi Yonezu",
-        "minutes": 16.124583333333334,
-        "plays": 5,
-        "percentageOfMinutes": 2.8
       },
       {
         "title": "She's Not Gone Yet but She's Leaving",
@@ -9372,11 +9358,25 @@
         "percentageOfMinutes": 2.7
       },
       {
-        "title": "99",
-        "artist": "MOB CHOIR",
-        "minutes": 11.8693,
-        "plays": 3,
-        "percentageOfMinutes": 2.1
+        "title": "\u9769\u547d\u9053\u4e2d - On The Way",
+        "artist": "AiNA THE END",
+        "minutes": 13.177866666666667,
+        "plays": 4,
+        "percentageOfMinutes": 2.4
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 12.8382,
+        "plays": 4,
+        "percentageOfMinutes": 2.3
+      },
+      {
+        "title": "\u30aa\u30c8\u30ce\u30b1 - Otonoke",
+        "artist": "Creepy Nuts",
+        "minutes": 12.375066666666667,
+        "plays": 4,
+        "percentageOfMinutes": 2.2
       },
       {
         "title": "Baby Fratelli",
@@ -9386,46 +9386,32 @@
         "percentageOfMinutes": 2.1
       },
       {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 11.733766666666666,
-        "plays": 2,
-        "percentageOfMinutes": 2.0
-      },
-      {
-        "title": "SPECIALZ",
-        "artist": "King Gnu",
-        "minutes": 11.69285,
-        "plays": 3,
-        "percentageOfMinutes": 2.0
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 11.666666666666666,
-        "plays": 2,
-        "percentageOfMinutes": 2.0
-      },
-      {
         "title": "SAMBA PATI",
         "artist": "Masayoshi Takanaka",
         "minutes": 11.486666666666666,
         "plays": 2,
-        "percentageOfMinutes": 2.0
+        "percentageOfMinutes": 2.1
       },
       {
         "title": "For The Girl",
         "artist": "The Fratellis",
         "minutes": 11.1422,
         "plays": 4,
-        "percentageOfMinutes": 1.9
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "title": "LOST IN PARADISE",
+        "artist": "ALI",
+        "minutes": 10.9322,
+        "plays": 2,
+        "percentageOfMinutes": 2.0
       },
       {
         "title": "Henrietta",
         "artist": "The Fratellis",
         "minutes": 10.5813,
         "plays": 3,
-        "percentageOfMinutes": 1.8
+        "percentageOfMinutes": 1.9
       },
       {
         "title": "SUNDROPS",
@@ -9435,30 +9421,16 @@
         "percentageOfMinutes": 1.8
       },
       {
-        "title": "JUST THE WAY YOU ARE",
+        "title": "AN INSATIABLE HIGH",
         "artist": "Masayoshi Takanaka",
-        "minutes": 10.2911,
-        "plays": 2,
+        "minutes": 10.150216666666667,
+        "plays": 1,
         "percentageOfMinutes": 1.8
-      },
-      {
-        "title": "IRIS OUT",
-        "artist": "Kenshi Yonezu",
-        "minutes": 10.104866666666666,
-        "plays": 4,
-        "percentageOfMinutes": 1.7
       },
       {
         "title": "Ole Black 'n' Blue Eyes",
         "artist": "The Fratellis",
         "minutes": 9.71665,
-        "plays": 3,
-        "percentageOfMinutes": 1.7
-      },
-      {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 9.62865,
         "plays": 3,
         "percentageOfMinutes": 1.7
       },
@@ -9474,6 +9446,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 8.366666666666667,
         "plays": 2,
+        "percentageOfMinutes": 1.5
+      },
+      {
+        "title": "SPECIALZ",
+        "artist": "King Gnu",
+        "minutes": 7.795233333333333,
+        "plays": 2,
         "percentageOfMinutes": 1.4
       },
       {
@@ -9481,14 +9460,14 @@
         "artist": "The Fratellis",
         "minutes": 7.592866666666667,
         "plays": 2,
-        "percentageOfMinutes": 1.3
+        "percentageOfMinutes": 1.4
       },
       {
         "title": "Chelsea Dagger",
         "artist": "The Fratellis",
         "minutes": 7.172433333333333,
         "plays": 2,
-        "percentageOfMinutes": 1.2
+        "percentageOfMinutes": 1.3
       },
       {
         "title": "Using You",
@@ -9498,10 +9477,31 @@
         "percentageOfMinutes": 1.2
       },
       {
+        "title": "She's Creeping",
+        "artist": "Royal Blood",
+        "minutes": 6.796866666666666,
+        "plays": 2,
+        "percentageOfMinutes": 1.2
+      },
+      {
         "title": "Flathead",
         "artist": "The Fratellis",
         "minutes": 6.581333333333333,
         "plays": 2,
+        "percentageOfMinutes": 1.2
+      },
+      {
+        "title": "KICK BACK",
+        "artist": "Kenshi Yonezu",
+        "minutes": 6.449833333333333,
+        "plays": 2,
+        "percentageOfMinutes": 1.2
+      },
+      {
+        "title": "MALIBU",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 6.25,
+        "plays": 1,
         "percentageOfMinutes": 1.1
       },
       {
@@ -9519,6 +9519,27 @@
         "percentageOfMinutes": 1.1
       },
       {
+        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 6.13355,
+        "plays": 1,
+        "percentageOfMinutes": 1.1
+      },
+      {
+        "title": "MAMBO MAGIC",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 6.016883333333333,
+        "plays": 1,
+        "percentageOfMinutes": 1.1
+      },
+      {
+        "title": "GOOD (BAD?) OLD DAYS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 5.433333333333334,
+        "plays": 1,
+        "percentageOfMinutes": 1.0
+      },
+      {
         "title": "The Adults Are Talking",
         "artist": "The Strokes",
         "minutes": 5.150883333333334,
@@ -9526,9 +9547,51 @@
         "percentageOfMinutes": 0.9
       },
       {
+        "title": "Limbo",
+        "artist": "Royal Blood",
+        "minutes": 4.884883333333334,
+        "plays": 1,
+        "percentageOfMinutes": 0.9
+      },
+      {
+        "title": "Million and One",
+        "artist": "Royal Blood",
+        "minutes": 4.312883333333334,
+        "plays": 1,
+        "percentageOfMinutes": 0.8
+      },
+      {
         "title": "departure!",
         "artist": "Masatoshi Ono",
         "minutes": 4.2919833333333335,
+        "plays": 1,
+        "percentageOfMinutes": 0.8
+      },
+      {
+        "title": "OH! TENGO SUERTE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 4.2111,
+        "plays": 1,
+        "percentageOfMinutes": 0.8
+      },
+      {
+        "title": "MY SECRET BEACH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.963766666666667,
+        "plays": 1,
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "99",
+        "artist": "MOB CHOIR",
+        "minutes": 3.9564333333333335,
+        "plays": 1,
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "Typhoons",
+        "artist": "Royal Blood",
+        "minutes": 3.9488833333333333,
         "plays": 1,
         "percentageOfMinutes": 0.7
       },
@@ -9537,19 +9600,40 @@
         "artist": "Arctic Monkeys",
         "minutes": 3.7471,
         "plays": 1,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.7
       },
       {
         "title": "Anjela",
         "artist": "TV Girl",
         "minutes": 3.7348833333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.7,
+        "plays": 1,
+        "percentageOfMinutes": 0.7
       },
       {
         "title": "While You Fade Away",
         "artist": "The Happy Fits",
         "minutes": 3.66215,
+        "plays": 1,
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "AIZO",
+        "artist": "King Gnu",
+        "minutes": 3.5976333333333335,
+        "plays": 1,
+        "percentageOfMinutes": 0.6
+      },
+      {
+        "title": "PLASTIC TEARS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.546666666666667,
         "plays": 1,
         "percentageOfMinutes": 0.6
       },
@@ -9575,6 +9659,13 @@
         "percentageOfMinutes": 0.6
       },
       {
+        "title": "Boilermaker",
+        "artist": "Royal Blood",
+        "minutes": 3.4913333333333334,
+        "plays": 1,
+        "percentageOfMinutes": 0.6
+      },
+      {
         "title": "Thief",
         "artist": "The Fratellis",
         "minutes": 3.4622166666666665,
@@ -9596,16 +9687,16 @@
         "percentageOfMinutes": 0.6
       },
       {
-        "title": "She's Creeping",
+        "title": "How Did We Get So Dark?",
         "artist": "Royal Blood",
-        "minutes": 3.398433333333333,
+        "minutes": 3.2988833333333334,
         "plays": 1,
         "percentageOfMinutes": 0.6
       },
       {
-        "title": "How Did We Get So Dark?",
+        "title": "How Many More Times",
         "artist": "Royal Blood",
-        "minutes": 3.2988833333333334,
+        "minutes": 3.1941333333333333,
         "plays": 1,
         "percentageOfMinutes": 0.6
       },
@@ -9614,7 +9705,14 @@
         "artist": "Royal Blood",
         "minutes": 3.1557666666666666,
         "plays": 1,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.6
+      },
+      {
+        "title": "Honeybrains",
+        "artist": "Royal Blood",
+        "minutes": 3.114116666666667,
+        "plays": 1,
+        "percentageOfMinutes": 0.6
       },
       {
         "title": "My Friend John",
@@ -9650,113 +9748,281 @@
         "minutes": 2.7502333333333335,
         "plays": 1,
         "percentageOfMinutes": 0.5
+      },
+      {
+        "title": "Oblivion",
+        "artist": "Royal Blood",
+        "minutes": 2.68755,
+        "plays": 1,
+        "percentageOfMinutes": 0.5
+      },
+      {
+        "title": "Loose Change",
+        "artist": "Royal Blood",
+        "minutes": 2.5997666666666666,
+        "plays": 1,
+        "percentageOfMinutes": 0.5
+      },
+      {
+        "title": "IRIS OUT",
+        "artist": "Kenshi Yonezu",
+        "minutes": 2.5262166666666666,
+        "plays": 1,
+        "percentageOfMinutes": 0.5
       }
     ],
     "month": [
       {
         "title": "RAINBOW",
         "artist": "Masayoshi Takanaka",
-        "minutes": 12.453333333333333,
-        "plays": 2,
-        "percentageOfMinutes": 17.2
+        "minutes": 18.68,
+        "plays": 3,
+        "percentageOfMinutes": 9.0
+      },
+      {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 17.0853,
+        "plays": 3,
+        "percentageOfMinutes": 8.2
       },
       {
         "title": "SPEED OF LOVE",
         "artist": "Masayoshi Takanaka",
-        "minutes": 10.566666666666666,
+        "minutes": 15.85,
+        "plays": 3,
+        "percentageOfMinutes": 7.6
+      },
+      {
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 11.666666666666666,
         "plays": 2,
-        "percentageOfMinutes": 14.6
+        "percentageOfMinutes": 5.6
+      },
+      {
+        "title": "JUST THE WAY YOU ARE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 10.2911,
+        "plays": 2,
+        "percentageOfMinutes": 5.0
+      },
+      {
+        "title": "AN INSATIABLE HIGH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 10.150216666666667,
+        "plays": 1,
+        "percentageOfMinutes": 4.9
       },
       {
         "title": "READY TO FLY",
         "artist": "Masayoshi Takanaka",
         "minutes": 6.950216666666667,
         "plays": 1,
-        "percentageOfMinutes": 9.6
+        "percentageOfMinutes": 3.4
       },
       {
-        "title": "THE MOON ROSE",
+        "title": "She's Creeping",
+        "artist": "Royal Blood",
+        "minutes": 6.796866666666666,
+        "plays": 2,
+        "percentageOfMinutes": 3.3
+      },
+      {
+        "title": "MALIBU",
         "artist": "Masayoshi Takanaka",
-        "minutes": 5.6951,
+        "minutes": 6.25,
         "plays": 1,
-        "percentageOfMinutes": 7.9
+        "percentageOfMinutes": 3.0
+      },
+      {
+        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 6.13355,
+        "plays": 1,
+        "percentageOfMinutes": 3.0
+      },
+      {
+        "title": "MAMBO MAGIC",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 6.016883333333333,
+        "plays": 1,
+        "percentageOfMinutes": 2.9
+      },
+      {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 5.866883333333333,
+        "plays": 1,
+        "percentageOfMinutes": 2.8
+      },
+      {
+        "title": "GOOD (BAD?) OLD DAYS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 5.433333333333334,
+        "plays": 1,
+        "percentageOfMinutes": 2.6
+      },
+      {
+        "title": "Limbo",
+        "artist": "Royal Blood",
+        "minutes": 4.884883333333334,
+        "plays": 1,
+        "percentageOfMinutes": 2.4
+      },
+      {
+        "title": "Million and One",
+        "artist": "Royal Blood",
+        "minutes": 4.312883333333334,
+        "plays": 1,
+        "percentageOfMinutes": 2.1
+      },
+      {
+        "title": "OH! TENGO SUERTE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 4.2111,
+        "plays": 1,
+        "percentageOfMinutes": 2.0
+      },
+      {
+        "title": "MY SECRET BEACH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.963766666666667,
+        "plays": 1,
+        "percentageOfMinutes": 1.9
+      },
+      {
+        "title": "Typhoons",
+        "artist": "Royal Blood",
+        "minutes": 3.9488833333333333,
+        "plays": 1,
+        "percentageOfMinutes": 1.9
       },
       {
         "title": "Crying Lightning",
         "artist": "Arctic Monkeys",
         "minutes": 3.7471,
         "plays": 1,
-        "percentageOfMinutes": 5.2
+        "percentageOfMinutes": 1.8
+      },
+      {
+        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.7,
+        "plays": 1,
+        "percentageOfMinutes": 1.8
       },
       {
         "title": "While You Fade Away",
         "artist": "The Happy Fits",
         "minutes": 3.66215,
         "plays": 1,
-        "percentageOfMinutes": 5.1
+        "percentageOfMinutes": 1.8
+      },
+      {
+        "title": "PLASTIC TEARS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.546666666666667,
+        "plays": 1,
+        "percentageOfMinutes": 1.7
       },
       {
         "title": "Little Monster",
         "artist": "Royal Blood",
         "minutes": 3.538483333333333,
         "plays": 1,
-        "percentageOfMinutes": 4.9
+        "percentageOfMinutes": 1.7
       },
       {
         "title": "Dangerous Animals",
         "artist": "Arctic Monkeys",
         "minutes": 3.5111,
         "plays": 1,
-        "percentageOfMinutes": 4.8
+        "percentageOfMinutes": 1.7
+      },
+      {
+        "title": "Boilermaker",
+        "artist": "Royal Blood",
+        "minutes": 3.4913333333333334,
+        "plays": 1,
+        "percentageOfMinutes": 1.7
       },
       {
         "title": "Arabella",
         "artist": "Arctic Monkeys",
         "minutes": 3.4559333333333333,
         "plays": 1,
-        "percentageOfMinutes": 4.8
+        "percentageOfMinutes": 1.7
       },
       {
         "title": "My Propeller",
         "artist": "Arctic Monkeys",
         "minutes": 3.4291,
         "plays": 1,
-        "percentageOfMinutes": 4.7
-      },
-      {
-        "title": "She's Creeping",
-        "artist": "Royal Blood",
-        "minutes": 3.398433333333333,
-        "plays": 1,
-        "percentageOfMinutes": 4.7
+        "percentageOfMinutes": 1.7
       },
       {
         "title": "How Did We Get So Dark?",
         "artist": "Royal Blood",
         "minutes": 3.2988833333333334,
         "plays": 1,
-        "percentageOfMinutes": 4.6
+        "percentageOfMinutes": 1.6
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 3.20955,
+        "plays": 1,
+        "percentageOfMinutes": 1.5
+      },
+      {
+        "title": "How Many More Times",
+        "artist": "Royal Blood",
+        "minutes": 3.1941333333333333,
+        "plays": 1,
+        "percentageOfMinutes": 1.5
       },
       {
         "title": "Mad Visions",
         "artist": "Royal Blood",
         "minutes": 3.1557666666666666,
         "plays": 1,
-        "percentageOfMinutes": 4.4
+        "percentageOfMinutes": 1.5
+      },
+      {
+        "title": "Honeybrains",
+        "artist": "Royal Blood",
+        "minutes": 3.114116666666667,
+        "plays": 1,
+        "percentageOfMinutes": 1.5
       },
       {
         "title": "Wild in Love",
         "artist": "The Happy Fits",
         "minutes": 2.80955,
         "plays": 1,
-        "percentageOfMinutes": 3.9
+        "percentageOfMinutes": 1.4
       },
       {
         "title": "Where Are You Now?",
         "artist": "Royal Blood",
         "minutes": 2.78,
         "plays": 1,
-        "percentageOfMinutes": 3.8
+        "percentageOfMinutes": 1.3
+      },
+      {
+        "title": "Oblivion",
+        "artist": "Royal Blood",
+        "minutes": 2.68755,
+        "plays": 1,
+        "percentageOfMinutes": 1.3
+      },
+      {
+        "title": "Loose Change",
+        "artist": "Royal Blood",
+        "minutes": 2.5997666666666666,
+        "plays": 1,
+        "percentageOfMinutes": 1.3
       }
     ],
     "year": [
@@ -10031,7 +10297,7 @@
         "artist": "Arctic Monkeys",
         "minutes": 170.92526666666666,
         "plays": 46,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.5
       },
       {
         "title": "From The Ritz To The Rubble",
@@ -10174,6 +10440,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "BREEZIN'",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 134.16666666666666,
+        "plays": 23,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Echo",
         "artist": "Clairo",
         "minutes": 134.08091666666667,
@@ -10216,10 +10489,24 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 128.80455,
+        "plays": 21,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Using You",
         "artist": "Mars Argo",
         "minutes": 128.49606666666668,
         "plays": 37,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "OH! TENGO SUERTE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 126.333,
+        "plays": 30,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10248,27 +10535,6 @@
         "artist": "Clairo",
         "minutes": 124.0646,
         "plays": 33,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "\u61a7\u308c\u306e\u30bb\u30fc\u30b7\u30a7\u30eb\u8af8\u5cf6",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.671,
-        "plays": 20,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "BREEZIN'",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.5,
-        "plays": 21,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "OH! TENGO SUERTE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 122.1219,
-        "plays": 29,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10377,6 +10643,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "THE MOON ROSE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 102.5118,
+        "plays": 18,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Safeword",
         "artist": "TV Girl",
         "minutes": 101.1556,
@@ -10388,6 +10661,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 99.79431666666666,
         "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "SEXY DANCE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 99.73701666666666,
+        "plays": 17,
         "percentageOfMinutes": 0.3
       },
       {
@@ -10454,13 +10734,6 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "SEXY DANCE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 93.87013333333333,
-        "plays": 16,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "I REMEMBER YOU",
         "artist": "Masayoshi Takanaka",
         "minutes": 92.65368333333333,
@@ -10475,17 +10748,17 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "THE MOON ROSE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 91.1216,
-        "plays": 16,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "I'll Be Faithful",
         "artist": "TV Girl",
         "minutes": 90.46666666666667,
         "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "SPEED OF LOVE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 89.81666666666666,
+        "plays": 17,
         "percentageOfMinutes": 0.3
       },
       {
@@ -10580,17 +10853,17 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "SPEED OF LOVE",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 84.53333333333333,
-        "plays": 16,
-        "percentageOfMinutes": 0.3
-      },
-      {
         "title": "Cynical One",
         "artist": "TV Girl",
         "minutes": 84.5225,
         "plays": 25,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "THUNDER STORM",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 83.4483,
+        "plays": 26,
         "percentageOfMinutes": 0.3
       },
       {
@@ -10619,13 +10892,6 @@
         "artist": "Her's",
         "minutes": 80.94658333333334,
         "plays": 23,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "THUNDER STORM",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 80.23875,
-        "plays": 25,
         "percentageOfMinutes": 0.3
       },
       {
@@ -10783,6 +11049,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "JUST THE WAY YOU ARE",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 66.89215,
+        "plays": 13,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Shake Me",
         "artist": "The Happy Fits",
         "minutes": 66.75753333333333,
@@ -10853,6 +11126,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "AN INSATIABLE HIGH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 60.9013,
+        "plays": 6,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Wanna Start A Band?",
         "artist": "Sleigh Bells",
         "minutes": 60.8251,
@@ -10895,10 +11175,10 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "JUST THE WAY YOU ARE",
+        "title": "MALIBU",
         "artist": "Masayoshi Takanaka",
-        "minutes": 56.60105,
-        "plays": 11,
+        "minutes": 56.25,
+        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -10951,6 +11231,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "She's Creeping",
+        "artist": "Royal Blood",
+        "minutes": 54.37493333333333,
+        "plays": 16,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Rock n Roll Will Break Your Heart",
         "artist": "The Fratellis",
         "minutes": 53.56666666666667,
@@ -10979,27 +11266,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "She's Creeping",
-        "artist": "Royal Blood",
-        "minutes": 50.9765,
-        "plays": 15,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "AN INSATIABLE HIGH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 50.751083333333334,
-        "plays": 5,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "MALIBU",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 50.0,
-        "plays": 8,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "Management",
         "artist": "Clairo",
         "minutes": 49.55773333333333,
@@ -11018,6 +11284,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 49.13333333333333,
         "plays": 11,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "GOOD (BAD?) OLD DAYS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 48.9,
+        "plays": 9,
         "percentageOfMinutes": 0.2
       },
       {
@@ -11056,18 +11329,25 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "Typhoons",
+        "artist": "Royal Blood",
+        "minutes": 47.3866,
+        "plays": 12,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "SWEET AGNES",
         "artist": "Masayoshi Takanaka",
         "minutes": 46.66883333333333,
         "plays": 10,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.1
       },
       {
         "title": "Cologne",
         "artist": "beabadoobee",
         "minutes": 46.662166666666664,
         "plays": 17,
-        "percentageOfMinutes": 0.2
+        "percentageOfMinutes": 0.1
       },
       {
         "title": "Little Monster",
@@ -11105,20 +11385,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "GOOD (BAD?) OLD DAYS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 43.46666666666667,
-        "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Typhoons",
-        "artist": "Royal Blood",
-        "minutes": 43.43771666666667,
-        "plays": 11,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "I REMEMBER CLIFFORD",
         "artist": "Masayoshi Takanaka",
         "minutes": 43.33506666666667,
@@ -11151,6 +11417,13 @@
         "artist": "beabadoobee",
         "minutes": 40.752,
         "plays": 12,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 40.7,
+        "plays": 11,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11224,17 +11497,17 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "\u30d0\u30fc\u30c9\u30a2\u30a4\u30e9\u30f3\u30c9\u6025\u884c",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 37.0,
-        "plays": 10,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Soren",
         "artist": "beabadoobee",
         "minutes": 36.2916,
         "plays": 9,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "MAMBO MAGIC",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 36.1013,
+        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11263,6 +11536,20 @@
         "artist": "Monsieur Perin\u00e9",
         "minutes": 34.6772,
         "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Honeybrains",
+        "artist": "Royal Blood",
+        "minutes": 34.25528333333333,
+        "plays": 11,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Limbo",
+        "artist": "Royal Blood",
+        "minutes": 34.194183333333335,
+        "plays": 7,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11336,13 +11623,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Honeybrains",
-        "artist": "Royal Blood",
-        "minutes": 31.141166666666667,
-        "plays": 10,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Dumb Enough",
         "artist": "Feni",
         "minutes": 31.106666666666666,
@@ -11399,6 +11679,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Million and One",
+        "artist": "Royal Blood",
+        "minutes": 30.190183333333334,
+        "plays": 7,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Let's Be Friends",
         "artist": "Emily Osment",
         "minutes": 30.1555,
@@ -11427,13 +11714,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "MAMBO MAGIC",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 30.084416666666666,
-        "plays": 5,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Babooshka - 2018 Remaster",
         "artist": "Kate Bush",
         "minutes": 29.8839,
@@ -11459,13 +11739,6 @@
         "artist": "The Happy Fits",
         "minutes": 29.587466666666668,
         "plays": 8,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Limbo",
-        "artist": "Royal Blood",
-        "minutes": 29.3093,
-        "plays": 6,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11514,6 +11787,13 @@
         "title": "No Way Out",
         "artist": "Susto",
         "minutes": 28.394666666666666,
+        "plays": 8,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "PLASTIC TEARS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 28.373333333333335,
         "plays": 8,
         "percentageOfMinutes": 0.1
       },
@@ -11637,13 +11917,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Million and One",
-        "artist": "Royal Blood",
-        "minutes": 25.8773,
-        "plays": 6,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Bubblegum Bitch",
         "artist": "MARINA",
         "minutes": 25.777666666666665,
@@ -11662,6 +11935,13 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 25.5555,
         "plays": 5,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "How Many More Times",
+        "artist": "Royal Blood",
+        "minutes": 25.553066666666666,
+        "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11707,13 +11987,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "PLASTIC TEARS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 24.826666666666668,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Entropy (2014 Original)",
         "artist": "Awkward Marina",
         "minutes": 24.603366666666666,
@@ -11738,6 +12011,13 @@
         "title": "MAMBO NO. 5 (DISCO DANGO)",
         "artist": "Masayoshi Takanaka",
         "minutes": 23.9013,
+        "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "MY SECRET BEACH",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 23.7826,
         "plays": 6,
         "percentageOfMinutes": 0.1
       },
@@ -11802,13 +12082,6 @@
         "artist": "Waterflame",
         "minutes": 22.367583333333332,
         "plays": 13,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "How Many More Times",
-        "artist": "Royal Blood",
-        "minutes": 22.358933333333333,
-        "plays": 7,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11889,10 +12162,24 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Boilermaker",
+        "artist": "Royal Blood",
+        "minutes": 20.948,
+        "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Powerlines",
         "artist": "beabadoobee",
         "minutes": 20.812283333333333,
         "plays": 7,
+        "percentageOfMinutes": 0.1
+      },
+      {
+        "title": "Loose Change",
+        "artist": "Royal Blood",
+        "minutes": 20.798133333333332,
+        "plays": 8,
         "percentageOfMinutes": 0.1
       },
       {
@@ -11942,13 +12229,6 @@
         "artist": "beabadoobee",
         "minutes": 19.86,
         "plays": 6,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "MY SECRET BEACH",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 19.818833333333334,
-        "plays": 5,
         "percentageOfMinutes": 0.1
       },
       {
@@ -12085,13 +12365,6 @@
         "percentageOfMinutes": 0.1
       },
       {
-        "title": "Loose Change",
-        "artist": "Royal Blood",
-        "minutes": 18.198366666666665,
-        "plays": 7,
-        "percentageOfMinutes": 0.1
-      },
-      {
         "title": "Purple Turtleneck",
         "artist": "Kevin Creel",
         "minutes": 18.0922,
@@ -12109,13 +12382,6 @@
         "title": "Changes",
         "artist": "The Happy Fits",
         "minutes": 17.602166666666665,
-        "plays": 5,
-        "percentageOfMinutes": 0.1
-      },
-      {
-        "title": "Boilermaker",
-        "artist": "Royal Blood",
-        "minutes": 17.456666666666667,
         "plays": 5,
         "percentageOfMinutes": 0.1
       },
@@ -12190,6 +12456,13 @@
         "percentageOfMinutes": 0.1
       },
       {
+        "title": "Oblivion",
+        "artist": "Royal Blood",
+        "minutes": 16.1253,
+        "plays": 6,
+        "percentageOfMinutes": 0.1
+      },
+      {
         "title": "Vampire Empire",
         "artist": "Big Thief",
         "minutes": 16.010583333333333,
@@ -12236,14 +12509,14 @@
         "artist": "Portugal. The Man",
         "minutes": 15.543066666666666,
         "plays": 4,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.0
       },
       {
         "title": "Cold Turkey",
         "artist": "The Happy Fits",
         "minutes": 15.5146,
         "plays": 6,
-        "percentageOfMinutes": 0.1
+        "percentageOfMinutes": 0.0
       },
       {
         "title": "I Want It All",
@@ -12369,13 +12642,6 @@
         "artist": "Fleetwood Mac",
         "minutes": 13.51065,
         "plays": 3,
-        "percentageOfMinutes": 0.0
-      },
-      {
-        "title": "Oblivion",
-        "artist": "Royal Blood",
-        "minutes": 13.43775,
-        "plays": 5,
         "percentageOfMinutes": 0.0
       },
       {
