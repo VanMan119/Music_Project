@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T04:18:45.601596+00:00",
-    "lastUpdated": "December 23, 2026 - 04:18 AM UTC"
+    "generatedAt": "2026-12-24T04:26:16.321492+00:00",
+    "lastUpdated": "December 24, 2026 - 04:26 AM UTC"
   },
   "artists": {
     "total": [
@@ -9,18 +9,18 @@
         "name": "Arctic Monkeys",
         "minutes": 7048.92,
         "plays": 2198,
-        "percentageOfMinutes": 19.2
+        "percentageOfMinutes": 19.1
       },
       {
         "name": "TV Girl",
-        "minutes": 5662.97,
-        "plays": 1649,
-        "percentageOfMinutes": 15.4
+        "minutes": 5714.9,
+        "plays": 1664,
+        "percentageOfMinutes": 15.5
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 3577.94,
-        "plays": 678,
+        "minutes": 3583.11,
+        "plays": 679,
         "percentageOfMinutes": 9.7
       },
       {
@@ -1532,30 +1532,48 @@
     ],
     "lastWeek": [
       {
+        "name": "TV Girl",
+        "minutes": 51.93,
+        "plays": 15,
+        "percentageOfMinutes": 86.8
+      },
+      {
+        "name": "Masayoshi Takanaka",
+        "minutes": 5.17,
+        "plays": 1,
+        "percentageOfMinutes": 8.6
+      },
+      {
         "name": "Liana Flores",
         "minutes": 2.7,
         "plays": 1,
-        "percentageOfMinutes": 100.0
+        "percentageOfMinutes": 4.5
       }
     ],
     "month": [
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 708.13,
-        "plays": 138,
-        "percentageOfMinutes": 78.7
+        "minutes": 713.3,
+        "plays": 139,
+        "percentageOfMinutes": 74.5
       },
       {
         "name": "Arctic Monkeys",
         "minutes": 120.67,
         "plays": 37,
-        "percentageOfMinutes": 13.4
+        "percentageOfMinutes": 12.6
       },
       {
         "name": "Royal Blood",
         "minutes": 62.0,
         "plays": 18,
-        "percentageOfMinutes": 6.9
+        "percentageOfMinutes": 6.5
+      },
+      {
+        "name": "TV Girl",
+        "minutes": 51.93,
+        "plays": 15,
+        "percentageOfMinutes": 5.4
       },
       {
         "name": "The Happy Fits",
@@ -1579,14 +1597,14 @@
       },
       {
         "name": "TV Girl",
-        "minutes": 5662.97,
-        "plays": 1649,
-        "percentageOfMinutes": 17.7
+        "minutes": 5714.9,
+        "plays": 1664,
+        "percentageOfMinutes": 17.9
       },
       {
         "name": "Masayoshi Takanaka",
-        "minutes": 3566.17,
-        "plays": 676,
+        "minutes": 3571.34,
+        "plays": 677,
         "percentageOfMinutes": 11.2
       },
       {
@@ -3069,8 +3087,8 @@
       {
         "title": "Hate Yourself",
         "artist": "TV Girl",
-        "minutes": 395.456,
-        "plays": 111,
+        "minutes": 399.01866666666666,
+        "plays": 112,
         "percentageOfMinutes": 1.1
       },
       {
@@ -3249,17 +3267,17 @@
         "percentageOfMinutes": 0.6
       },
       {
+        "title": "Anjela",
+        "artist": "TV Girl",
+        "minutes": 201.6837,
+        "plays": 54,
+        "percentageOfMinutes": 0.5
+      },
+      {
         "title": "Flathead",
         "artist": "The Fratellis",
         "minutes": 200.73066666666668,
         "plays": 61,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "Anjela",
-        "artist": "TV Girl",
-        "minutes": 197.94881666666666,
-        "plays": 53,
         "percentageOfMinutes": 0.5
       },
       {
@@ -3347,6 +3365,13 @@
         "percentageOfMinutes": 0.5
       },
       {
+        "title": "The Blonde",
+        "artist": "TV Girl",
+        "minutes": 174.616,
+        "plays": 46,
+        "percentageOfMinutes": 0.5
+      },
+      {
         "title": "If You Were There, Beware",
         "artist": "Arctic Monkeys",
         "minutes": 173.66,
@@ -3386,13 +3411,6 @@
         "artist": "ALI",
         "minutes": 163.983,
         "plays": 30,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "The Blonde",
-        "artist": "TV Girl",
-        "minutes": 163.228,
-        "plays": 43,
         "percentageOfMinutes": 0.4
       },
       {
@@ -3473,6 +3491,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "Birds Dont Sing",
+        "artist": "TV Girl",
+        "minutes": 143.0531,
+        "plays": 41,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Sexy to Someone",
         "artist": "Clairo",
         "minutes": 141.99325,
@@ -3522,24 +3547,17 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Echo",
-        "artist": "Clairo",
-        "minutes": 134.08091666666667,
-        "plays": 35,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Birds Dont Sing",
+        "title": "Lovers Rock",
         "artist": "TV Girl",
-        "minutes": 132.5858,
+        "minutes": 135.48266666666666,
         "plays": 38,
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Lovers Rock",
-        "artist": "TV Girl",
-        "minutes": 131.91733333333335,
-        "plays": 37,
+        "title": "Echo",
+        "artist": "Clairo",
+        "minutes": 134.08091666666667,
+        "plays": 35,
         "percentageOfMinutes": 0.4
       },
       {
@@ -3568,7 +3586,7 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 128.80455,
         "plays": 21,
-        "percentageOfMinutes": 0.4
+        "percentageOfMinutes": 0.3
       },
       {
         "title": "Using You",
@@ -3613,6 +3631,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "Louise",
+        "artist": "TV Girl",
+        "minutes": 123.15356666666666,
+        "plays": 38,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "A Certain Romance",
         "artist": "Arctic Monkeys",
         "minutes": 121.44,
@@ -3652,13 +3677,6 @@
         "artist": "TV Girl",
         "minutes": 116.875,
         "plays": 25,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "Louise",
-        "artist": "TV Girl",
-        "minutes": 116.6718,
-        "plays": 36,
         "percentageOfMinutes": 0.3
       },
       {
@@ -4054,6 +4072,13 @@
         "percentageOfMinutes": 0.2
       },
       {
+        "title": "The Getaway",
+        "artist": "TV Girl",
+        "minutes": 85.89196666666666,
+        "plays": 23,
+        "percentageOfMinutes": 0.2
+      },
+      {
         "title": "Glory of the Snow",
         "artist": "Clairo",
         "minutes": 85.416,
@@ -4096,10 +4121,10 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "The Getaway",
+        "title": "Daughter of a Cop",
         "artist": "TV Girl",
-        "minutes": 82.15753333333333,
-        "plays": 22,
+        "minutes": 81.83466666666666,
+        "plays": 32,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4131,10 +4156,10 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Daughter of a Cop",
+        "title": "Her and Her Friend",
         "artist": "TV Girl",
-        "minutes": 79.27733333333333,
-        "plays": 31,
+        "minutes": 80.16765,
+        "plays": 23,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4166,10 +4191,17 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Her and Her Friend",
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 77.5,
+        "plays": 15,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "Pantyhose",
         "artist": "TV Girl",
-        "minutes": 76.6821,
-        "plays": 22,
+        "minutes": 76.70563333333334,
+        "plays": 26,
         "percentageOfMinutes": 0.2
       },
       {
@@ -4222,13 +4254,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Pantyhose",
-        "artist": "TV Girl",
-        "minutes": 73.75541666666666,
-        "plays": 25,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "All The Way Through",
         "artist": "TV Girl",
         "minutes": 73.50333333333333,
@@ -4240,13 +4265,6 @@
         "artist": "TV Girl",
         "minutes": 73.125,
         "plays": 25,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "SUNDROPS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 72.33333333333333,
-        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
@@ -9278,11 +9296,88 @@
     ],
     "lastWeek": [
       {
+        "title": "The Blonde",
+        "artist": "TV Girl",
+        "minutes": 11.388,
+        "plays": 3,
+        "percentageOfMinutes": 19.0
+      },
+      {
+        "title": "Birds Dont Sing",
+        "artist": "TV Girl",
+        "minutes": 10.4673,
+        "plays": 3,
+        "percentageOfMinutes": 17.5
+      },
+      {
+        "title": "Louise",
+        "artist": "TV Girl",
+        "minutes": 6.481766666666666,
+        "plays": 2,
+        "percentageOfMinutes": 10.8
+      },
+      {
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 5.166666666666667,
+        "plays": 1,
+        "percentageOfMinutes": 8.6
+      },
+      {
+        "title": "Anjela",
+        "artist": "TV Girl",
+        "minutes": 3.7348833333333333,
+        "plays": 1,
+        "percentageOfMinutes": 6.2
+      },
+      {
+        "title": "The Getaway",
+        "artist": "TV Girl",
+        "minutes": 3.7344333333333335,
+        "plays": 1,
+        "percentageOfMinutes": 6.2
+      },
+      {
+        "title": "Lovers Rock",
+        "artist": "TV Girl",
+        "minutes": 3.5653333333333332,
+        "plays": 1,
+        "percentageOfMinutes": 6.0
+      },
+      {
+        "title": "Hate Yourself",
+        "artist": "TV Girl",
+        "minutes": 3.562666666666667,
+        "plays": 1,
+        "percentageOfMinutes": 6.0
+      },
+      {
+        "title": "Her and Her Friend",
+        "artist": "TV Girl",
+        "minutes": 3.48555,
+        "plays": 1,
+        "percentageOfMinutes": 5.8
+      },
+      {
+        "title": "Pantyhose",
+        "artist": "TV Girl",
+        "minutes": 2.9502166666666665,
+        "plays": 1,
+        "percentageOfMinutes": 4.9
+      },
+      {
         "title": "rises the moon",
         "artist": "Liana Flores",
         "minutes": 2.6988166666666666,
         "plays": 1,
-        "percentageOfMinutes": 100.0
+        "percentageOfMinutes": 4.5
+      },
+      {
+        "title": "Daughter of a Cop",
+        "artist": "TV Girl",
+        "minutes": 2.5573333333333332,
+        "plays": 1,
+        "percentageOfMinutes": 4.3
       }
     ],
     "month": [
@@ -9291,105 +9386,105 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 71.8523,
         "plays": 13,
-        "percentageOfMinutes": 8.0
+        "percentageOfMinutes": 7.5
       },
       {
         "title": "Goblin\u2019s Theme",
         "artist": "Masayoshi Takanaka",
         "minutes": 54.44883333333333,
         "plays": 10,
-        "percentageOfMinutes": 6.1
+        "percentageOfMinutes": 5.7
       },
       {
         "title": "Cave City",
         "artist": "Masayoshi Takanaka",
         "minutes": 43.72395,
         "plays": 9,
-        "percentageOfMinutes": 4.9
+        "percentageOfMinutes": 4.6
       },
       {
         "title": "Heaven and Earth",
         "artist": "Masayoshi Takanaka",
         "minutes": 39.14085,
         "plays": 7,
-        "percentageOfMinutes": 4.3
+        "percentageOfMinutes": 4.1
       },
       {
         "title": "Died Out",
         "artist": "Masayoshi Takanaka",
         "minutes": 37.37533333333333,
         "plays": 7,
-        "percentageOfMinutes": 4.2
+        "percentageOfMinutes": 3.9
       },
       {
         "title": "Monochrome",
         "artist": "Masayoshi Takanaka",
         "minutes": 36.14485,
         "plays": 7,
-        "percentageOfMinutes": 4.0
+        "percentageOfMinutes": 3.8
       },
       {
         "title": "March For Colors",
         "artist": "Masayoshi Takanaka",
         "minutes": 32.0979,
         "plays": 9,
-        "percentageOfMinutes": 3.6
+        "percentageOfMinutes": 3.4
       },
       {
         "title": "Who?",
         "artist": "Masayoshi Takanaka",
         "minutes": 31.523333333333333,
         "plays": 7,
-        "percentageOfMinutes": 3.5
+        "percentageOfMinutes": 3.3
       },
       {
         "title": "Into the Sky",
         "artist": "Masayoshi Takanaka",
         "minutes": 28.81775,
         "plays": 5,
-        "percentageOfMinutes": 3.2
+        "percentageOfMinutes": 3.0
       },
       {
         "title": "SPEED OF LOVE",
         "artist": "Masayoshi Takanaka",
         "minutes": 26.416666666666668,
         "plays": 5,
-        "percentageOfMinutes": 2.9
+        "percentageOfMinutes": 2.8
       },
       {
         "title": "RAINBOW",
         "artist": "Masayoshi Takanaka",
         "minutes": 24.906666666666666,
         "plays": 4,
-        "percentageOfMinutes": 2.8
+        "percentageOfMinutes": 2.6
       },
       {
         "title": "Smoke",
         "artist": "Masayoshi Takanaka",
         "minutes": 23.922166666666666,
         "plays": 5,
-        "percentageOfMinutes": 2.7
+        "percentageOfMinutes": 2.5
       },
       {
         "title": "THE MOON ROSE",
         "artist": "Masayoshi Takanaka",
         "minutes": 22.7804,
         "plays": 4,
-        "percentageOfMinutes": 2.5
+        "percentageOfMinutes": 2.4
       },
       {
         "title": "Gray",
         "artist": "Masayoshi Takanaka",
         "minutes": 21.414416666666668,
         "plays": 5,
-        "percentageOfMinutes": 2.4
+        "percentageOfMinutes": 2.2
       },
       {
         "title": "BREEZIN'",
         "artist": "Masayoshi Takanaka",
         "minutes": 17.5,
         "plays": 3,
-        "percentageOfMinutes": 1.9
+        "percentageOfMinutes": 1.8
       },
       {
         "title": "READY TO FLY",
@@ -9403,21 +9498,28 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 13.54665,
         "plays": 3,
-        "percentageOfMinutes": 1.5
+        "percentageOfMinutes": 1.4
       },
       {
         "title": "BRASILIAN SKIES",
         "artist": "Masayoshi Takanaka",
         "minutes": 11.7671,
         "plays": 2,
-        "percentageOfMinutes": 1.3
+        "percentageOfMinutes": 1.2
       },
       {
         "title": "SEXY DANCE",
         "artist": "Masayoshi Takanaka",
         "minutes": 11.733766666666666,
         "plays": 2,
-        "percentageOfMinutes": 1.3
+        "percentageOfMinutes": 1.2
+      },
+      {
+        "title": "The Blonde",
+        "artist": "TV Girl",
+        "minutes": 11.388,
+        "plays": 3,
+        "percentageOfMinutes": 1.2
       },
       {
         "title": "Crying Lightning",
@@ -9431,14 +9533,21 @@
         "artist": "Arctic Monkeys",
         "minutes": 10.5333,
         "plays": 3,
-        "percentageOfMinutes": 1.2
+        "percentageOfMinutes": 1.1
+      },
+      {
+        "title": "Birds Dont Sing",
+        "artist": "TV Girl",
+        "minutes": 10.4673,
+        "plays": 3,
+        "percentageOfMinutes": 1.1
       },
       {
         "title": "Arabella",
         "artist": "Arctic Monkeys",
         "minutes": 10.3678,
         "plays": 3,
-        "percentageOfMinutes": 1.2
+        "percentageOfMinutes": 1.1
       },
       {
         "title": "JUST THE WAY YOU ARE",
@@ -9466,40 +9575,47 @@
         "artist": "Arctic Monkeys",
         "minutes": 9.6515,
         "plays": 3,
-        "percentageOfMinutes": 1.1
+        "percentageOfMinutes": 1.0
       },
       {
         "title": "Fluorescent Adolescent",
         "artist": "Arctic Monkeys",
         "minutes": 8.67465,
         "plays": 3,
-        "percentageOfMinutes": 1.0
+        "percentageOfMinutes": 0.9
       },
       {
         "title": "MY SECRET BEACH",
         "artist": "Masayoshi Takanaka",
         "minutes": 7.927533333333334,
         "plays": 2,
-        "percentageOfMinutes": 0.9
+        "percentageOfMinutes": 0.8
       },
       {
         "title": "BELEZA PULA",
         "artist": "Masayoshi Takanaka",
         "minutes": 7.88355,
         "plays": 1,
-        "percentageOfMinutes": 0.9
+        "percentageOfMinutes": 0.8
       },
       {
         "title": "She's Creeping",
         "artist": "Royal Blood",
         "minutes": 6.796866666666666,
         "plays": 2,
-        "percentageOfMinutes": 0.8
+        "percentageOfMinutes": 0.7
       },
       {
         "title": "How Did We Get So Dark?",
         "artist": "Royal Blood",
         "minutes": 6.597766666666667,
+        "plays": 2,
+        "percentageOfMinutes": 0.7
+      },
+      {
+        "title": "Louise",
+        "artist": "TV Girl",
+        "minutes": 6.481766666666666,
         "plays": 2,
         "percentageOfMinutes": 0.7
       },
@@ -9529,14 +9645,14 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 6.13355,
         "plays": 1,
-        "percentageOfMinutes": 0.7
+        "percentageOfMinutes": 0.6
       },
       {
         "title": "MAMBO MAGIC",
         "artist": "Masayoshi Takanaka",
         "minutes": 6.016883333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.7
+        "percentageOfMinutes": 0.6
       },
       {
         "title": "Mardy Bum",
@@ -9588,18 +9704,25 @@
         "percentageOfMinutes": 0.6
       },
       {
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 5.166666666666667,
+        "plays": 1,
+        "percentageOfMinutes": 0.5
+      },
+      {
         "title": "RADIO RIO",
         "artist": "Masayoshi Takanaka",
         "minutes": 5.1111,
         "plays": 1,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.5
       },
       {
         "title": "BLUE LAGOON",
         "artist": "Masayoshi Takanaka",
         "minutes": 5.083333333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.6
+        "percentageOfMinutes": 0.5
       },
       {
         "title": "Limbo",
@@ -9655,28 +9778,28 @@
         "artist": "Masayoshi Takanaka",
         "minutes": 4.2951,
         "plays": 1,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "Sleep",
         "artist": "Royal Blood",
         "minutes": 4.283333333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "505",
         "artist": "Arctic Monkeys",
         "minutes": 4.2264333333333335,
         "plays": 1,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "OH! TENGO SUERTE",
         "artist": "Masayoshi Takanaka",
         "minutes": 4.2111,
         "plays": 1,
-        "percentageOfMinutes": 0.5
+        "percentageOfMinutes": 0.4
       },
       {
         "title": "PALM STREET",
@@ -9703,6 +9826,20 @@
         "title": "FINGER DANCIN\u2019",
         "artist": "Masayoshi Takanaka",
         "minutes": 3.7617666666666665,
+        "plays": 1,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Anjela",
+        "artist": "TV Girl",
+        "minutes": 3.7348833333333333,
+        "plays": 1,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "The Getaway",
+        "artist": "TV Girl",
+        "minutes": 3.7344333333333335,
         "plays": 1,
         "percentageOfMinutes": 0.4
       },
@@ -9742,6 +9879,20 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "Lovers Rock",
+        "artist": "TV Girl",
+        "minutes": 3.5653333333333332,
+        "plays": 1,
+        "percentageOfMinutes": 0.4
+      },
+      {
+        "title": "Hate Yourself",
+        "artist": "TV Girl",
+        "minutes": 3.562666666666667,
+        "plays": 1,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "PLASTIC TEARS",
         "artist": "Masayoshi Takanaka",
         "minutes": 3.546666666666667,
@@ -9770,6 +9921,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "Her and Her Friend",
+        "artist": "TV Girl",
+        "minutes": 3.48555,
+        "plays": 1,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Hook, Line & Sinker",
         "artist": "Royal Blood",
         "minutes": 3.462666666666667,
@@ -9788,14 +9946,14 @@
         "artist": "Arctic Monkeys",
         "minutes": 3.2237666666666667,
         "plays": 1,
-        "percentageOfMinutes": 0.4
+        "percentageOfMinutes": 0.3
       },
       {
         "title": "How Many More Times",
         "artist": "Royal Blood",
         "minutes": 3.1941333333333333,
         "plays": 1,
-        "percentageOfMinutes": 0.4
+        "percentageOfMinutes": 0.3
       },
       {
         "title": "Old Yellow Bricks",
@@ -9808,6 +9966,13 @@
         "title": "Honeybrains",
         "artist": "Royal Blood",
         "minutes": 3.114116666666667,
+        "plays": 1,
+        "percentageOfMinutes": 0.3
+      },
+      {
+        "title": "Pantyhose",
+        "artist": "TV Girl",
+        "minutes": 2.9502166666666665,
         "plays": 1,
         "percentageOfMinutes": 0.3
       },
@@ -9875,11 +10040,18 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "Daughter of a Cop",
+        "artist": "TV Girl",
+        "minutes": 2.5573333333333332,
+        "plays": 1,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Dancing Shoes",
         "artist": "Arctic Monkeys",
         "minutes": 2.3522166666666666,
         "plays": 1,
-        "percentageOfMinutes": 0.3
+        "percentageOfMinutes": 0.2
       },
       {
         "title": "You Probably Couldn't See For The Lights But You Were Staring Straight At Me",
@@ -9914,8 +10086,8 @@
       {
         "title": "Hate Yourself",
         "artist": "TV Girl",
-        "minutes": 395.456,
-        "plays": 111,
+        "minutes": 399.01866666666666,
+        "plays": 112,
         "percentageOfMinutes": 1.2
       },
       {
@@ -10087,17 +10259,17 @@
         "percentageOfMinutes": 0.7
       },
       {
+        "title": "Anjela",
+        "artist": "TV Girl",
+        "minutes": 201.6837,
+        "plays": 54,
+        "percentageOfMinutes": 0.6
+      },
+      {
         "title": "Flathead",
         "artist": "The Fratellis",
         "minutes": 200.73066666666668,
         "plays": 61,
-        "percentageOfMinutes": 0.6
-      },
-      {
-        "title": "Anjela",
-        "artist": "TV Girl",
-        "minutes": 197.94881666666666,
-        "plays": 53,
         "percentageOfMinutes": 0.6
       },
       {
@@ -10157,6 +10329,13 @@
         "percentageOfMinutes": 0.5
       },
       {
+        "title": "The Blonde",
+        "artist": "TV Girl",
+        "minutes": 174.616,
+        "plays": 46,
+        "percentageOfMinutes": 0.5
+      },
+      {
         "title": "If You Were There, Beware",
         "artist": "Arctic Monkeys",
         "minutes": 173.66,
@@ -10203,13 +10382,6 @@
         "artist": "ALI",
         "minutes": 163.983,
         "plays": 30,
-        "percentageOfMinutes": 0.5
-      },
-      {
-        "title": "The Blonde",
-        "artist": "TV Girl",
-        "minutes": 163.228,
-        "plays": 43,
         "percentageOfMinutes": 0.5
       },
       {
@@ -10269,6 +10441,13 @@
         "percentageOfMinutes": 0.5
       },
       {
+        "title": "Birds Dont Sing",
+        "artist": "TV Girl",
+        "minutes": 143.0531,
+        "plays": 41,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "Sexy to Someone",
         "artist": "Clairo",
         "minutes": 141.99325,
@@ -10311,24 +10490,17 @@
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Echo",
-        "artist": "Clairo",
-        "minutes": 134.08091666666667,
-        "plays": 35,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Birds Dont Sing",
+        "title": "Lovers Rock",
         "artist": "TV Girl",
-        "minutes": 132.5858,
+        "minutes": 135.48266666666666,
         "plays": 38,
         "percentageOfMinutes": 0.4
       },
       {
-        "title": "Lovers Rock",
-        "artist": "TV Girl",
-        "minutes": 131.91733333333335,
-        "plays": 37,
+        "title": "Echo",
+        "artist": "Clairo",
+        "minutes": 134.08091666666667,
+        "plays": 35,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10402,6 +10574,13 @@
         "percentageOfMinutes": 0.4
       },
       {
+        "title": "Louise",
+        "artist": "TV Girl",
+        "minutes": 123.15356666666666,
+        "plays": 38,
+        "percentageOfMinutes": 0.4
+      },
+      {
         "title": "A Certain Romance",
         "artist": "Arctic Monkeys",
         "minutes": 121.44,
@@ -10434,13 +10613,6 @@
         "artist": "TV Girl",
         "minutes": 116.875,
         "plays": 25,
-        "percentageOfMinutes": 0.4
-      },
-      {
-        "title": "Louise",
-        "artist": "TV Girl",
-        "minutes": 116.6718,
-        "plays": 36,
         "percentageOfMinutes": 0.4
       },
       {
@@ -10710,6 +10882,13 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "The Getaway",
+        "artist": "TV Girl",
+        "minutes": 85.89196666666666,
+        "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Glory of the Snow",
         "artist": "Clairo",
         "minutes": 85.416,
@@ -10738,10 +10917,10 @@
         "percentageOfMinutes": 0.3
       },
       {
-        "title": "The Getaway",
+        "title": "Daughter of a Cop",
         "artist": "TV Girl",
-        "minutes": 82.15753333333333,
-        "plays": 22,
+        "minutes": 81.83466666666666,
+        "plays": 32,
         "percentageOfMinutes": 0.3
       },
       {
@@ -10759,17 +10938,17 @@
         "percentageOfMinutes": 0.3
       },
       {
+        "title": "Her and Her Friend",
+        "artist": "TV Girl",
+        "minutes": 80.16765,
+        "plays": 23,
+        "percentageOfMinutes": 0.3
+      },
+      {
         "title": "Trouble\u2019s Coming",
         "artist": "Royal Blood",
         "minutes": 79.94,
         "plays": 21,
-        "percentageOfMinutes": 0.3
-      },
-      {
-        "title": "Daughter of a Cop",
-        "artist": "TV Girl",
-        "minutes": 79.27733333333333,
-        "plays": 31,
         "percentageOfMinutes": 0.2
       },
       {
@@ -10780,10 +10959,17 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Her and Her Friend",
+        "title": "SUNDROPS",
+        "artist": "Masayoshi Takanaka",
+        "minutes": 77.5,
+        "plays": 15,
+        "percentageOfMinutes": 0.2
+      },
+      {
+        "title": "Pantyhose",
         "artist": "TV Girl",
-        "minutes": 76.6821,
-        "plays": 22,
+        "minutes": 76.70563333333334,
+        "plays": 26,
         "percentageOfMinutes": 0.2
       },
       {
@@ -10829,13 +11015,6 @@
         "percentageOfMinutes": 0.2
       },
       {
-        "title": "Pantyhose",
-        "artist": "TV Girl",
-        "minutes": 73.75541666666666,
-        "plays": 25,
-        "percentageOfMinutes": 0.2
-      },
-      {
         "title": "All The Way Through",
         "artist": "TV Girl",
         "minutes": 73.50333333333333,
@@ -10847,13 +11026,6 @@
         "artist": "TV Girl",
         "minutes": 73.125,
         "plays": 25,
-        "percentageOfMinutes": 0.2
-      },
-      {
-        "title": "SUNDROPS",
-        "artist": "Masayoshi Takanaka",
-        "minutes": 72.33333333333333,
-        "plays": 14,
         "percentageOfMinutes": 0.2
       },
       {
